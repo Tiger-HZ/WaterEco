@@ -1,0 +1,599 @@
+RESEARCH
+European Spine Journal
+https://doi.org/10.1007/s00586-026-10363-y
+ Yunus Ziya Arslan
+yunus.arslan@tau.edu.tr
+Kadriye Sahin Yorgun
+kadriyeesahin@gmail.com
+Hasan Kemal Surmen
+hksurmen@iuc.edu.tr
+Mina Jelacic
+minajelacic@yahoo.com
+Fuat Bilgili
+fuat.bilgili@istanbul.edu.tr
+1 Department of Orthopedics and Traumatology, Istanbul 
+University, Istanbul, Turkey
+2 Vocational School of Technical Sciences, Istanbul University 
+Cerrahpaşa, Istanbul, Turkey
+3 Scolio Control Clinic, Novi Sad, Serbia
+4 Department of Robotics and Intelligent Systems, Turkish-
+German University, Istanbul, Turkey
+Abstract
+Purpose Adolescent idiopathic scoliosis (AIS) is a three-dimensional spinal deformity and clinical follow-up mainly relies 
+on the Cobb angle measured from two-dimensional radiographs. Since this measure may not fully reflect brace-induced 
+changes in trunk shape and appearance, this study aimed to evaluate brace effectiveness by comparing Cobb angle changes 
+with trunk surface remodeling assessed using radiation-free 3D surface scanning.
+Methods This retrospective study analyzed superimposed pre- and post-treatment trunk surface scans to generate 3D dis-
+tance color maps and calculate RMS deviation metrics in 3D (RMS-3D) and 2D (RMS-2D). Signed Cobb angle change 
+(ΔCobb; negative values indicate Cobb angle reduction) was used to retain the direction of radiographic change. Associa-
+tions between ΔCobb and RMS metrics were examined using Pearson correlation analysis, and simple linear regression 
+tested the predictive value of RMS-3D for ΔCobb. Absolute Cobb angle change (|ΔCobb|) was also evaluated as a secondary 
+analysis. Statistical significance was set at p < 0.05.
+Results ΔCobb demonstrated significant positive correlations with RMS-2D (r = 0.711, p = 0.021) and RMS-3D (r = 0.795, 
+p = 0.006), indicating significant associations between signed Cobb angle change and the surface-deviation measures. Simple 
+linear regression showed that RMS-3D significantly predicted ΔCobb (slope = 4.43, p = 0.006), explaining 63.1% of the 
+variance. In the secondary analysis, correlations between |ΔCobb| and RMS metrics did not reach statistical significance 
+(|ΔCobb| vs. RMS-3D: r = − 0.509, p = 0.133; |ΔCobb| vs. RMS-2D: r = − 0.153, p = 0.672). Given the small sample size, these 
+findings should be interpreted cautiously.
+Conclusion Surface topography objectively quantified and visualized brace-induced trunk remodeling in AIS and may com-
+plement radiographic assessment in monitoring brace effectiveness.
+Keywords Adolescent idiopathic scoliosis · Bracing · Cobb angle · Surface topography · 3D surface scanning · RMS 
+deviation · Rigo-Chêneau brace
+Received: 3 May 2026 / Revised: 12 August 2026 / Accepted: 6 September 2026
+© The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, part of Springer Nature 2026
+Evaluation of the effect of Rigo-Chêneau type brace on adolescent 
+idiopathic scoliosis using computer-aided modeling and 3D surface 
+analysis
+Kadriye Sahin Yorgun1 · Hasan Kemal Surmen2 · Mina Jelacic3 · Fuat Bilgili1 · Yunus Ziya Arslan4
+1 3
+European Spine Journal
+Introduction
+ Adolescent idiopathic scoliosis (AIS) is a structural spinal 
+disorder of unknown etiology that emerges during adoles-
+cence and results in a three-dimensional (3D) deformity of 
+the spine [1, 2], and the Cobb angle remains the most widely 
+used parameter to quantify curve severity [3].
+Although the Cobb angle is the standard radiographic 
+metric for coronal-plane assessment, it has inherent limi-
+tations in representing the 3D nature of scoliosis [4–6]. 
+Moreover, as this method relies on ionizing radiation, it 
+is not ideal for frequent follow-up. Repeated radiographic 
+examinations have been associated with an increased long-
+term risk of malignancy, particularly in growing individuals 
+[7–10].
+Among conservative treatments, bracing remains a cor-
+nerstone of AIS management. Rigo-Chêneau type thoraco-
+lumbosacral orthoses are designed to achieve 3D correction 
+through curve-specific contact and expansion areas. Specifi-
+cally shaped contact areas apply corrective forces to promi-
+nent regions, while corresponding expansion areas allow the 
+concave regions of the trunk to expand during correction and 
+breathing. Together, these mechanisms aim to reduce trunk 
+asymmetry, improve coronal alignment and regional derota-
+tion, and optimize the sagittal profile [11–13]. Accordingly, 
+changes in radiographic curve severity during brace treat-
+ment may be accompanied by corresponding changes in 3D 
+trunk morphology.
+Several radiation-free surface topography techniques, 
+such as Moiré topography, raster-stereography, the Inte-
+grated Shape Imaging System, Quantec systems, and 3D 
+surface scanners have been developed to evaluate trunk 
+morphology in scoliosis [14–15]. While these approaches 
+provide valuable information about trunk asymmetry, many 
+of them primarily focus on dorsal surface parameters or 
+rely on predefined morphological indices rather than direct 
+surface-to-surface comparison of trunk geometry over time.
+Accordingly, the aim of this study was to evaluate 
+post-treatment changes in trunk surface morphology after 
+Rigo-Chêneau brace treatment in patients with AIS. Using 
+non-radiographic 3D body scanning, we assessed both 
+global surface remodeling across the entire trunk and local-
+ized horizontal-plane alterations using transverse cross-
+sectional analysis. This approach would extend beyond 
+dorsal-only assessment and examine how closely observed 
+morphological changes align with the intended biomechani-
+cal correction principles of the brace.
+Materials and methods
+This retrospective study was conducted at the Department 
+of Orthopedics and Traumatology, Istanbul University. The 
+study included patients who were diagnosed with adoles-
+cent idiopathic scoliosis (AIS) and referred to the orthot-
+ics and prosthetics application center between January 2021 
+and December 2022. Ethical approval was obtained from 
+the Istanbul University Faculty of Medicine Non-Interven-
+tional Clinical Research Ethics Committee (Approval No: 
+E-29624016-050.04-2753448).
+Participants and study criteria
+From a cohort of 25 patients followed for 12 months after 
+brace initiation, 10 subjects (2 males, 8 females; mean 
+age 11.10 ± 1.10 years, range 10–13 years) with AIS were 
+included in the study. The inclusion criteria were:
+ ● confirmed diagnosis of AIS.
+ ● the presence of a single structural curve, defined as ei-
+ther a thoracic or a lumbar curve and classified accord-
+ing to the Rigo classification as A₁, A₂, C₁, E₁, or E₂.
+ ● age between 10 and 18 years at the time of evaluation.
+ ● treatment with a Rigo Chêneau-type brace for one year.
+ ● a curve magnitude between 10° and 45° measured on 
+standing posteroanterior radiographs, and.
+ ● radiographic and 3D surface assessments performed on 
+the same day.
+Patients with single curves were specifically selected to 
+obtain a more homogeneous study population and mini-
+mize the confounding effects of compensatory or secondary 
+curves on trunk surface measurements.
+Exclusion criteria included a history of prior brace treat-
+ment, previous spinal surgery, Cobb angle less than 10° 
+or greater than 45°, and the presence of double structural 
+curves or other spinal deformities inconsistent with isolated 
+single-curve AIS.
+Each participant underwent physical examination, radio-
+graphic evaluation, and 3D body scanning prior to brace 
+fabrication. Braces were constructed according to their 
+curve classification. After completing the prescribed period 
+of brace use (12 months), patients were re-evaluated with 
+follow-up X-rays and 3D scans.
+Imaging and data processing
+Cobb angles were measured to assess radiographic changes. 
+3D trunk surface data were acquired using the DigiME 3D 
+Body Scanner (DIGI Bilgi Teknolojileri A.Ş., Istanbul, 
+Türkiye), a portable markerless 3D scanning system based 
+1 3
+European Spine Journal
+on infrared depth sensing. The depth-sensing system esti-
+mates the distance to the body surface and reconstructs 
+a 3D surface model. The reported measurement error is 
+approximately 3.8 mm for a circumference measurement of 
+101.6 cm.
+All alignment procedures were performed in Blender 
+4.0 (Blender Foundation, Amsterdam, Netherlands) before 
+cropping. The full-body meshes were initially translated so 
+that their volume centroids coincided with the coordinate 
+origin. Alignment was then visually inspected in the frontal, 
+sagittal, and transverse planes using C7, the bilateral axil-
+lary folds, the umbilicus, and the bilateral posterior superior 
+iliac spine regions as anatomical surface references. When 
+residual positional or rotational mismatch was identified, the 
+follow-up mesh was manually adjusted by translation and/
+or rotation. No isotropic or anisotropic anatomical scaling 
+was applied. Non-trunk regions were subsequently removed 
+using the predefined anatomical boundaries: C7 for the cra-
+nial limit, the sacral/trochanteric level for the caudal limit, 
+and the acromial regions for the lateral boundaries [16].
+The aligned and cropped models were exported to Geo-
+magic Control X (3D Systems, Rock Hill, SC, USA) for 
+surface comparison [17]. The pre-treatment mesh was des-
+ignated as the reference model and the follow-up mesh as 
+the comparison model. No additional automated alignment 
+algorithm, iterative closest point (ICP) procedure, or other 
+best-fit surface-matching procedure was applied in Geo-
+magic Control X. Superposition was based on the rigid 
+alignment previously completed in Blender 4.0.
+The color maps visually represented signed distances 
+between the aligned trunk surfaces. Following the standard-
+ized deviation-map settings reported by Komeili et al. [18], 
+a color scale ranging from − 22 to + 22 mm was applied 
+uniformly to all participants, with deviations between − 3 
+and + 3 mm displayed in green. Positive and negative devia-
+tions were displayed in red and blue, respectively, to visual-
+ize outward and inward displacement.
+Additionally, a horizontal cross-section was obtained 
+at the estimated apical level using anatomical references. 
+This level was selected to provide a localized assessment of 
+transverse trunk morphology in the region associated with 
+the curve apex. Superimposed pre- and post-treatment con-
+tours were used to visualize local changes in trunk promi-
+nence and concave-side expansion.
+Surface deviation and RMS calculation
+RMS values were automatically calculated by Geomagic 
+Control X after surface comparison. Lower RMS values 
+indicate greater similarity between the models, whereas 
+higher values reflect greater surface discrepancies. RMS-
+3D was calculated from the three-dimensional comparison 
+of the complete cropped trunk surfaces, and therefore, pro-
+vided a global summary of surface discrepancy across the 
+evaluated trunk region. In contrast, RMS-2D was derived 
+from a single transverse contour at the estimated apical level 
+and was used as a complementary measure of localized 
+horizontal-plane change. Thus, RMS-3D provided broader 
+spatial coverage of trunk morphology than the localized 
+RMS-2D measure, consistent with previous surface-topog-
+raphy approaches using the entire torso surface to charac-
+terize three-dimensional trunk deformity [19]. Although 
+higher values of both measures indicate greater geometric 
+discrepancy between the pre- and post-treatment scans, 
+RMS-3D represents global trunk-surface change, whereas 
+RMS-2D represents localized change at the selected apical 
+level. In addition, color-coded deviation maps were gener-
+ated to visually demonstrate regional changes.
+Statistical analysis
+All statistical analyses were performed using SPSS (version 
+25.0, IBM Corp., Armonk, NY, USA). Descriptive statis-
+tics were presented as mean ± standard deviation (SD). The 
+Shapiro–Wilk test was used to evaluate the normality of the 
+data distribution. Since all variables met the assumption of 
+normality, parametric tests were applied.
+Pearson correlation analysis was conducted to examine 
+the relationships of signed ΔCobb with RMS-3D and RMS-
+2D. A simple linear regression analysis was performed with 
+RMS-3D as the independent variable and signed ΔCobb 
+as the dependent variable. Absolute Cobb angle change 
+(|ΔCobb|) was additionally examined as a secondary analy-
+sis. A two-sided p-value < 0.05 was considered statistically 
+significant.
+Results
+Descriptive statistics
+Participant characteristics are presented in Table 1. The 
+cohort included 10 adolescents (8 females, 2 males) aged 
+10–13 years (11.1 ± 1.1). Most participants had thoracic 
+curves (8/10), with a right-sided curve direction predomi-
+nating (7/10). Baseline Cobb angles ranged from 22.0° to 
+42.5° (29.7 ± 6.7), and brace wear duration was 12 months 
+for all cases.
+Descriptive statistics for Cobb angle change (ΔCobb), 
+RMS-2D, and RMS-3D are presented in Table 2. Negative 
+values of ΔCobb indicate a reduction in Cobb angle. The 
+mean ΔCobb was − 6.45° ± 8.58°, indicating an overall ten-
+dency toward radiographic improvement within the cohort 
+(Table 2).
+1 3
+European Spine Journal
+Correlation analysis (Primary Analysis: Signed 
+ΔCobb)
+Pearson correlation analysis demonstrated significant posi-
+tive associations between signed ΔCobb and both surface 
+deviation metrics (Table 3). ΔCobb was positively correlated 
+with RMS-2D (r = 0.711, p = 0.021) and RMS-3D (r = 0.795, 
+p = 0.006). The correlation between RMS-2D and RMS-3D 
+was not statistically significant (r = 0.453, p = 0.188).
+The relationships between signed ΔCobb and the two 
+surface-deviation measures are illustrated in Fig. 1. The 
+scatterplots show the individual participant observations 
+and fitted linear trends for signed ΔCobb versus RMS-3D 
+and RMS-2D, providing a visual representation of the cor-
+relations reported in Table 3.
+Regression analysis
+To further evaluate the predictive capacity of surface topog-
+raphy metrics, a simple linear regression model was con-
+structed with RMS-3D as the independent variable and 
+signed ΔCobb as the dependent variable. The model was sta-
+tistically significant (slope = 4.43, p = 0.006) and explained 
+63.1% of the variance in ΔCobb (R2 = 0.631; adjusted R² = 
+0.585) (Table 4).
+Secondary analysis (Magnitude of Change: |ΔCobb|)
+When absolute Cobb angle change (|ΔCobb|) was analyzed, 
+the correlations with RMS metrics did not reach statistical 
+significance. The association between |ΔCobb| and RMS-
+3D was moderate but not significant (r = -0.509, p = 0.133), 
+whereas |ΔCobb| and RMS-2D demonstrated a weak non-
+significant association (r = -0.153, p = 0.672).
+Qualitative assessment of 3D deviation maps
+Further qualitative inspection of the 3D distance color devi-
+ation maps revealed an exploratory pattern within the pres-
+ent cohort (Fig. 2). Cases with Cobb angle reductions of 
+≥ 9° generally demonstrated the expected shift in deviation 
+distribution (blue on the convex side and red on the concave 
+side), whereas cases with reductions of ≤ 8° showed more 
+variable or absent pattern shifts. This observation was based 
+on visual inspection and should be regarded as descriptive 
+rather than as evidence of a validated cut-off value.
+Table 1 Participant characteristics (n = 10)
+Case Sex Age (Years) Curve Direction Curve Region Apex Baseline Cobb 
+Angle (°)
+Brace 
+Wear 
+Duration 
+(Months)
+1 Female 10 Left L L2 24.0 12
+2 Female 10 Right T T8 25.0 12
+3 Female 10 Right T T9 28.0 12
+4 Female 11 Right T T10 35.0 12
+5 Female 10 Right T T9 28.0 12
+6 Female 12 Right L L1 42.5 12
+7 Female 11 Left T T8 24.9 12
+8 Male 13 Right T T8 30.0 12
+9 Female 12 Right T T10 38.0 12
+10 Male 12 Left T T9 22.0 12
+Mean ± SD (Range) — 11.1 ± 1.1 
+(10–13)
+— — — 29.7 ± 6.7 
+(22.0–42.5)
+12 
+(Fixed)
+Abbreviations: T, thoracic; L, lumbar
+Table 2 Descriptive statistics for Cobb angle change (ΔCobb) and 
+RMS-based surface deviation metrics (RMS-2D, RMS-3D) (n = 10)
+Variable Mean ± SD 95% CI 
+(Lower–
+Upper)
+Median Min–Max
+ΔCobb (°) -6.45 ± 8.58 (-12.59) 
+– (-0.31)
+-10.00 -15.0–
+10.0
+RMS-2D (mm) 6.17 ± 1.43 5.15–7.19 5.89 4.59–9.44
+RMS-3D (mm) 6.96 ± 1.54 5.86–8.06 6.85 4.68–9.30
+Table 3 Pearson correlation matrix between signed Cobb angle change 
+(ΔCobb) and surface deviation metrics (n = 10)
+ΔCobb RMS-2D RMS-3D
+ΔCobb 1 0.711 (p = 0.021) 0.795 (p = 0.006)
+RMS-2D 0.711 (p = 0.021) 1 0.453 (p = 0.188)
+RMS-3D 0.795 (p = 0.006) 0.453 (p = 0.188) 1
+Note: Pearson correlation (two-tailed). Statistical significance was 
+set at p < 0.05. Negative values of ΔCobb indicate a reduction in Cobb 
+angle
+1 3
+European Spine Journal
+Discussion
+The present study applies radiation-free 3D surface scan-
+ning combined with computer-aided surface comparison 
+to quantify brace-induced trunk surface changes in adoles-
+cents with AIS treated with Rigo Chêneau-type braces. The 
+results showed a significant positive correlation between 
+ΔCobb and RMS-3D, whereas the association with RMS-
+2D was weaker. Furthermore, simple linear regression anal-
+ysis showed that RMS-3D significantly predicted ΔCobb. 
+These findings indicate that RMS-3D is associated with 
+radiographic changes observed during brace treatment and 
+may provide complementary information on longitudinal 
+trunk surface remodeling.
+When the magnitude of Cobb angle change (|ΔCobb|) 
+was analyzed, the associations with RMS metrics did not 
+reach statistical significance. The correlation between 
+|ΔCobb| and RMS-3D was moderate but did not reach sta-
+tistical significance in this cohort. Given the small sample 
+size, these findings should be interpreted cautiously. Further 
+studies with larger cohorts are needed to examine the rela-
+tionship between the magnitude of radiographic change and 
+RMS-based surface deviation measures.
+The apparent difference in deviation-map patterns 
+between cases with Cobb angle reductions of ≥ 9° and those 
+with smaller reductions was an exploratory visual observa-
+tion in this small single-curve cohort. The 9° value should 
+not be interpreted as a clinically or statistically validated 
+threshold. Larger cohorts, including patients with different 
+and multiple curve configurations, are required to determine 
+whether this pattern is reproducible and suitable for quanti-
+tative evaluation.
+According to the Scoliosis Research Society, the Cobb 
+angle remains the gold standard for diagnosis and severity 
+assessment [20]. However, Cobb angle alone does not pro-
+vide information about cosmetic changes or rib cage asym-
+metries [21]. It has been emphasized that improvements in 
+Cobb angle do not always correspond to cosmetic improve-
+ments [22]. Our findings align with this concept by demon-
+strating that three-dimensional surface metrics may capture 
+remodeling patterns that are not fully represented by planar 
+angular measurements.
+Surface topography offers a non-invasive and radiation-
+free complementary tool for long-term monitoring [16, 23, 
+24]. Although EOS imaging reduces radiation exposure [25], 
+surface topography eliminates it entirely. Given that adoles-
+cents with AIS may undergo multiple radiographs during 
+follow-up [7], and considering the increased malignancy 
+risk associated with cumulative radiation exposure [9], 
+Table 4 Simple linear regression model predicting signed Cobb angle 
+change (ΔCobb) from RMS-3D (n = 10)
+Parameter Value
+Intercept (β₀) -37.29
+Slope (β₁ – RMS-3D) 4.43
+R2 0.631
+Adjusted R2 0.585
+Note: The regression coefficient (β₁) was statistically significant 
+(p = 0.006)
+Fig. 1 Relationships between signed Cobb angle change and surface-
+deviation measures. Scatterplots show individual observations for 
+signed ΔCobb versus (a) RMS-3D and (b) RMS-2D. Solid lines and 
+shaded bands indicate fitted linear trends and 95% confidence inter-
+vals, respectively. Negative ΔCobb values indicate Cobb angle reduc-
+tion. Pearson correlations were r = 0.795 (p = 0.006) for RMS-3D and 
+r = 0.711 (p = 0.021) for RMS-2D (n = 10)
+ 
+1 3
+European Spine Journal
+Fig. 2 Representative case illustrating 3D and 2D 
+surface deviation analysis following brace treat-
+ment. (a) Dorsal 3D deviation map showing posterior 
+morphological remodeling. (b) Left lateral view of 
+post-treatment surface deviations mapped onto the 
+pre-treatment model. (c) Right lateral view of surface 
+deviations. (d) Posterior trunk model showing the 
+reference line used to define the transverse cross-
+section. (e) Transverse 2D cross-section at apex level 
+illustrating horizontal displacement. Color bars indi-
+cate signed surface deviations in millimeters; positive 
+and negative values represent outward and inward 
+displacement, respectively
+ 
+1 3
+European Spine Journal
+adjunct monitoring tools are clinically valuable. However, 
+surface topography should not be considered a replacement 
+for radiographic evaluation. Rather, it may function as an 
+adjunct tool to help identify visits where radiographic reas-
+sessment is most warranted. Future larger-scale studies are 
+required to validate predictive thresholds and refine clinical 
+decision algorithms.
+Consistent with SOSORT recommendations, treatment 
+success should extend beyond Cobb reduction and include 
+cosmetic and postural outcomes [22]. The integration of 3D 
+distance color maps into clinical workflow allows objective 
+Fig. 2 (continued)
+ 
+1 3
+European Spine Journal
+visualization of brace effects and may enhance patient 
+adherence and individualized brace optimization according 
+to Rigo Concept principles.
+From a clinical perspective, RMS-3D and 3D distance 
+color maps can provide objective feedback on brace-induced 
+trunk remodeling between radiographic visits. This may 
+support (i) early identification of suboptimal brace effect, 
+(ii) targeted brace adjustments aligned with Rigo Concept 
+principles, and (iii) patient-centered discussions focusing on 
+cosmetic and postural changes in addition to radiographic 
+outcomes.
+In practice, these tools may provide complementary 
+information on longitudinal trunk-surface changes, includ-
+ing changes in trunk prominences and concave-side expan-
+sion. Such information should be interpreted together with 
+clinical examination and standard radiographic assessment 
+when considering brace management and follow-up.
+This study has several limitations. First, the relatively 
+small sample size (n = 10) may limit the detection of mod-
+erate associations, particularly for magnitude-based anal-
+yses (|ΔCobb|). Therefore, the non-significant findings 
+for |ΔCobb| should be interpreted cautiously. Second, the 
+retrospective design may introduce selection bias. Third, 
+only single-curve AIS cases were included, limiting gen-
+eralizability to double or complex curves. Accordingly, 
+the exploratory pattern observed in the 3D deviation maps 
+should not be extrapolated to other curve configurations 
+without further validation. Fourth, physiological growth 
+during the 12-month follow-up could not be quantitatively 
+separated from treatment-related changes in trunk morphol-
+ogy. Although centroid-based alignment standardized the 
+spatial positioning of the pre- and post-treatment models, 
+it does not eliminate changes in trunk dimensions associ-
+ated with growth. Therefore, the RMS values should be 
+interpreted as representing total longitudinal trunk-surface 
+change during the treatment period rather than exclusively 
+brace-induced remodeling. In addition, because the initial 
+centroid-based positioning was performed using the full-
+body meshes, differences in arm position between scans 
+could potentially influence the initial alignment. Although 
+subsequent visual inspection and manual translational/rota-
+tional refinement were performed using anatomical surface 
+references, this step was operator-dependent. Fifth, the one-
+year follow-up interval prevented evaluation of short-term 
+responsiveness.
+Conclusion
+Surface topography and 3D distance color mapping 
+may enable objective monitoring of brace-induced trunk 
+remodeling in AIS. RMS-3D demonstrated a significant 
+association with signed Cobb angle change and may pro-
+vide complementary information on longitudinal trunk 
+surface remodeling. Further studies with larger cohorts are 
+needed to evaluate the relationship between RMS-based sur-
+face deviation measures and the magnitude of radiographic 
+change. Surface topography should therefore be considered 
+an adjunct, radiation-free monitoring tool that complements 
+radiographic evaluation in AIS management.
+Author contributions K.S.Y., H.K.M. and Y.Z.A. wrote the main 
+manuscript text. M.J and F.B. edited the manuscript. The study was 
+designed by K.S.Y., H.K.M. , Y.Z.A., M.J., and F.B. All authors re-
+viewed the manuscript.
+Data availability The data are available upon request .
+Declarations
+Conflict of interest The authors declare no competing interests.
+References
+1. Perdriolle R, Vidal J (1987) Morphology of scoliosis: three-
+dimensional evolution. Orthopedics 10:909–915. h t t p s : / / d o i . o r g 
+/ 1 0 . 3 9 2 8 / 0 1 4 7 - 7 4 4 7 - 1 9 8 7 0 6 0 1 - 1 0 
+2. Hresko MT (2013) Clinical practice. Idiopathic scoliosis in ado-
+lescents. N Engl J Med 368:834–841. h t t p s : / / d o i . o r g / 1 0 . 1 0 5 6 / N E 
+J M c p 1 2 0 9 0 6 3 
+3. Bernstein P, Metzler J, Weinzierl M, Seifert C, Kisel W, Wacker 
+M (2021) Radiographic scoliosis angle estimation: spline-based 
+measurement reveals superior reliability compared to traditional 
+COBB method. Eur Spine J 30:676–685. h t t p s : / / d o i . o r g / 1 0 . 1 0 0 7 / 
+s 0 0 5 8 6 - 0 2 0 - 0 6 5 7 7 - 3 
+4. Liang Z, Wang Q, Xia C, Chen Z, Xu M, Liang G et al (2024) 
+From 2D to 3D: automatic measurement of the Cobb angle in 
+adolescent idiopathic scoliosis with the weight-bearing 3D imag-
+ing. Spine J 24:1282–1292. h t t p s : / / d o i . o r g / 1 0 . 1 0 1 6 / j . s p i n e e . 2 0 2 4 
+. 0 3 . 0 1 9 
+5. Lechner R, Putzer D, Dammerer D, Liebensteiner M, Bach C, 
+Thaler M (2017) Comparison of two- and three-dimensional mea-
+surement of the Cobb angle in scoliosis. Int Orthop 41:957–962. 
+https:/ /doi.or g/10.10 07/s0 0264-016-3359-0
+6. Główka P, Politarczyk W, Janusz P, Woźniak Ł, Kotwicki T 
+(2020) The method for measurement of the three-dimensional 
+scoliosis angle from standard radiographs. BMC Musculoskelet 
+Disord 21:475. https:/ /doi.or g/10.11 86/s1 2891-020-03494-w
+7. Simony A, Hansen EJ, Christensen SB, Carreon LY, Andersen 
+MO (2016) Incidence of cancer in adolescent idiopathic scoliosis 
+patients treated 25 years previously. Eur Spine J 25:3366–3370. 
+https:/ /doi.or g/10.10 07/s0 0586-016-4747-2
+8. Nash CL Jr, Gregg EC, Brown RH, Pillai K (1979) Risks of expo-
+sure to X-rays in patients undergoing long-term treatment for sco-
+liosis. J Bone Joint Surg Am 61:371–374. h t t p s : / / d o i . o r g / 1 0 . 2 1 0 6 / 
+0 0 0 0 4 6 2 3 - 1 9 7 9 6 1 0 3 0 - 0 0 0 0 9 
+9. Hoffman DA, Lonstein JE, Morin MM, Visscher W, Harris 
+BS III, Boice JD Jr (1989) Breast cancer in women with sco-
+liosis exposed to multiple diagnostic x rays. J Natl Cancer Inst 
+81:1307–1312. https:/ /doi.or g/10.10 93/jn ci/81.17.1307
+10. Luan FJ, Wan Y, Mak KC, Ma CJ, Wang HQ (2020) Cancer and 
+mortality risks of patients with scoliosis from radiation exposure: 
+1 3
+European Spine Journal
+a systematic review and meta-analysis. Eur Spine J 29:3123–
+3134. https:/ /doi.or g/10.10 07/s0 0586-020-06573-7
+11. Rigo M, Jelačić M (2017) Brace technology thematic series: the 
+3D Rigo Chêneau-type brace. Scoliosis Spinal Disord 12:10. 
+https:/ /doi.or g/10.11 86/s1 3013-017-0114-2
+12. Rigo MD, Villagrasa M, Gallo D (2010) A specific scoliosis clas-
+sification correlating with brace treatment: description and reli-
+ability. Scoliosis 5:1. https:/ /doi.or g/10.11 86/17 48-7161-5-1
+13. Kotwicki T, Pietrzak S, Szulc A (2002) Three-dimensional action 
+of Chêneau brace on thoracolumbar scoliosis. Stud Health Technol 
+Inf 88:226–229. https:/ /doi.or g/10.32 33/97 8-1-60750-932-5-226
+14. Ajemba PO, Durdle NG, Hill DL, Raso VJ (2007) A torso-imag-
+ing system to quantify the deformity associated with scoliosis. 
+IEEE Trans Instrum Meas 56:1520–1526. h t t p s : / / d o i . o r g / 1 0 . 1 1 0 9 
+/ T I M . 2 0 0 7 . 9 0 3 5 9 2 
+15. Patias P, Grivas TB, Kaspiris A, Aggouris C, Drakoutos E (2010) 
+A review of the trunk surface metrics used as scoliosis and other 
+deformities evaluation indices. Scoliosis 5:12. h t t p s : / / d o i . o r g / 1 0 . 
+1 1 8 6 / 1 7 4 8 - 7 1 6 1 - 5 - 1 2 
+16. Rothstock S, Weiss HR, Krueger D, Paul L (2020) Clinical classi-
+fication of scoliosis patients using machine learning and marker-
+less 3D surface trunk data. Med Biol Eng Comput 58:2953–2962. 
+https:/ /doi.or g/10.10 07/s1 1517-020-02258-x
+17. Parent EC, Damaraju S, Hill DL, Lou E, Smetaniuk D (2010) 
+Identifying the best surface topography parameters for detecting 
+idiopathic scoliosis curve progression. Stud Health Technol Inf 
+158:78–82. https:/ /doi.or g/10.32 33/97 8-1-60750-573-0-78
+18. Komeili A, Westover LM, Parent EC, Moreau M, El-Rich M, 
+Adeeb S (2014) Surface topography asymmetry maps categoriz-
+ing external deformity in scoliosis. Spine J 14:973–983e2. h t t p s : / 
+/ d o i . o r g / 1 0 . 1 0 1 6 / j . s p i n e e . 2 0 1 3 . 0 9 . 0 3 2 
+19. Komeili A, Westover L, Parent EC, El-Rich M, Adeeb S (2015) 
+Correlation between a novel surface topography asymmetry anal-
+ysis and radiographic data in scoliosis. Spine Deform 3:303–311. 
+https:/ /doi.or g/10.10 16/j. jspd.2015.02.002
+20. Negrini S, Atanasio S, Zaina F, Romano M, Parzini S, Negrini A 
+(2008) End-growth results of bracing and exercises for adolescent 
+idiopathic scoliosis. Prospective worst-case analysis. Stud Health 
+Technol Inf 135:395–408
+21. Negrini S, Donzelli S, Lusini M, Zaina F (2012) Bracing can 
+reduce high degree curves and improve aesthetics immediately 
+after the end of growth. Final results of a retrospective case series. 
+Stud Health Technol Inf 176:393–396. h t t p s : / / d o i . o r g / 1 0 . 3 2 3 3 / 9 7 
+8 - 1 - 6 1 4 9 9 - 0 6 7 - 3 - 3 9 3 
+22. Schreiber S, Parent EC, Hill DL, Hedden DM, Moreau MJ, 
+Southon SC (2019) Patients with adolescent idiopathic scoliosis 
+perceive positive improvements regardless of change in the Cobb 
+angle: results from a randomized controlled trial comparing a 
+6-month Schroth intervention added to standard care and standard 
+care alone. SOSORT 2018 Award winner. BMC Musculoskelet 
+Disord 20:319. https:/ /doi.or g/10.11 86/s1 2891-019-2695-9
+23. Drerup B, Hierholzer E (1994) Back shape measurement using 
+video rasterstereography and three-dimensional reconstruction of 
+spinal shape. Clin Biomech (Bristol Avon) 9:28–36. h t t p s : / / d o i . o r 
+g / 1 0 . 1 0 1 6 / 0 2 6 8 - 0 0 3 3 ( 9 4 ) 9 0 0 5 5 - 8 
+24. Kinel E, Kotwicki T, Stryła W, Szulc A (2012) Corrective bracing 
+for severe idiopathic scoliosis in adolescence: influence of brace 
+on trunk morphology. Sci World J 2012:435158. h t t p s : / / d o i . o r g / 1 
+0 . 1 1 0 0 / 2 0 1 2 / 4 3 5 1 5 8 
+25. Luo TD, Stans AA, Schueler BA, Larson AN (2015) Cumulative 
+radiation exposure with EOS imaging compared with standard 
+spine radiographs. Spine Deform 3:144–150. h t t p s : / / d o i . o r g / 1 0 . 1 
+0 1 6 / j . j s p d . 2 0 1 4 . 0 9 . 0 4 9 
+Publisher’s note Springer Nature remains neutral with regard to juris-
+dictional claims in published maps and institutional affiliations.
+Springer Nature or its licensor (e.g. a society or other partner) holds 
+exclusive rights to this article under a publishing agreement with the 
+author(s) or other rightsholder(s); author self-archiving of the accepted 
+manuscript version of this article is solely governed by the terms of 
+such publishing agreement and applicable law.

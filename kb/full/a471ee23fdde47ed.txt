@@ -1,0 +1,1222 @@
+ORIGINAL ARTICLE
+Online ISSN 1976-7951
+Print ISSN 1976-7633issn_last
+Asia-Pacific Journal of Atmospheric Sciences (2026) 62:34
+https://doi.org/10.1007/s13143-026-00453-8
+ Shi Yueqin
+shiyq@cma.gov.cn
+1 CMA Cloud-Precipitation Physics and Weather Modification 
+Key Laboratory (CPML), CMA Weather Modification Centre 
+(WMC), Beijing 100081, China
+2 Xiongan Atmospheric Boundary Layer Key Laboratory, 
+China Meteorological Administration, 
+Xiong’an New Area 071800, China
+3 Key Laboratory of Meteorology and Ecological Environment 
+of Hebei Province, Hebei Provincial Weather Modification 
+Centre, Shijiazhuang 050021, China
+4 Taihang Mountains and Yanshan Mountains Field Research 
+Station for Heavy Rainfall, CMA, 054200 Xingtai, China
+Abstract
+The atmospheric-water budget and microphysical processes of light-to-moderate snowfall process remain insufficiently 
+quantified, restricting the understanding and artificial modification of snowfall. Based on the WRF model coupled with 
+the CAMS microphysics scheme and a detailed cold-cloud seeding module, a light-to-moderate snowfall event in North 
+China was studies. The atmospheric-water conversion, microphysics associated with supercooled water and snow, as well 
+as the effects of cold-cloud seeding were explored. The results reveal various stage-wise dominant physical mechanisms: 
+during the development stage, water vapor flux convergence and local consumption serve as the primary moisture sources. 
+Abundant supercooled water forms in early stage, while quickly consumed through Bergeron process and riming. Snow 
+particles form jointly through deposition, ice auto-conversion, supercooled water riming, and ice aggregation. During the 
+mature stage, hydrometeor flux convergence and local consumption make substantial contributions to the maintenance 
+of snowfall. Supercooled water content remains negligible, and snow formation is governed solely by deposition and ice 
+auto-conversion. During the dissipation stage, local water vapor consumption emerges as the primary moisture source. 
+Additional artificial seeding simulations further verify that supercooled water in light-to-moderate snowfall can be effec-
+tively exploited to enhance precipitation, while the seeding effect is more sensitive to the seeding location. This study 
+provides valuable references for investigating snowfall formation mechanisms and advancing the rational utilization of 
+cloud water resources.
+Keywords Snowfall · Atmospheric water conversions · Microphysical processes · Cloud seeding · Numerical simulation
+Received: 26 December 2025 / Revised: 15 August 2026 / Accepted: 16 August 2026 / Published online: 18 September 2026
+© The Author(s) under exclusive licence to Korean Meteorological Society and Springer Nature B.V. 2026
+Study on the Mechanism of Atmospheric Water Conversion During a 
+Snowfall Process in Winter in North China
+Shen Shujing1 · Shi Yueqin1 · Dong Xiaobo2,3,4 · Sun Jing1 · Wang Xiaoqing3 · Liu Weiguo1 · Zhao Shuwen1 · 
+Shao Tianbin1
+1 Introduction
+Snowfall is the primary form of precipitation during winter 
+in middle-to-high latitudes and high-altitude regions. As a 
+critical link in the global hydrological cycle, it exerts a pro-
+found influence on human production and livelihoods (Ras-
+mussen et al. 2012). The formation of snowfall involves 
+complex microphysical processes, including deposition, 
+riming, aggregation, and multiplication. In-depth investiga-
+tion into the atmospheric water conversions during snowfall 
+processes can provide a scientific basis for understanding 
+the formation mechanism of snowfall and for the rational 
+development and utilization of cloud water resources.
+Since the 1950 s, scientists have conducted a series 
+of studies on the macro and micro structures and conver-
+sion processes of snow (Ludlam 1955; Deshler et al. 1990; 
+Geerts et al. 2010; Jing et al. 2015). You et al. (1989) imple-
+mented field observation experiments of cloud structure of 
+34 Page 2 of 23
+S. Shujing et al.
+snowfall by using aircraft and radar in Urumqi, Xinjiang, 
+indicating that deposition and aggregation are predominant 
+processes of snow formation. Schneebeli et al. (2013) stud-
+ied the snowfall process in the Alps through observation, 
+indicating that ice, spoke-shaped snow, and large coalescent 
+snow particles are distributed at − 30℃, − 15℃, and 0℃, 
+respectively. Some studies emphasize the particular role of 
+supercooled water in snowfall events. For instance, obser-
+vations of Borys et al. (2000, 2003) showed that the riming 
+rate and snowfall intensity of the mixed-phase topographic 
+cloud are weakened with the decrease of cloud droplets. 
+Battaglia and Delanoe (2013) used 532 nm lidar to detect 
+the supercooled water layer of the snowfall cloud from 2007 
+to 2010. They pointed out that liquid water is prevalent in 
+the continental snowfall cloud system, with approximately 
+33% of which found to contain supercooled water or mixed-
+phase layers. They further indicated that the supercooled 
+water often appears in the clouds with cloud-top tempera-
+tures higher than − 23.5℃. Jia et al. (2018) analyzed the 
+spectral distribution and terminal velocity of precipitation 
+particles over the Haituo Mountain in Beijing using data of 
+snow particle spectrometer and cloud radar, and discovered 
+that the cloud top of snowfall is relatively low and there is 
+the least liquid water content in the cloud. Chen et al. (2018) 
+preliminarily analyzed the characteristics of snowfall based 
+on cloud radar and showed that supercooled droplets may 
+appear in the strong updraft during the development stage. 
+Gehring et al. (2020) based on the dual-polarization radar 
+data, pointed out that sufficient supercooled water can drive 
+intense riming processes. Yan et al. (2023) found that super-
+cooled water in the warm conveyor belt over North China 
+exerts an extremely important impact on microphysical pro-
+cesses such as riming and multiplication of ice in the early 
+stage of snowfall.
+With the development of cloud models and computing 
+resources, the numerical models are also widely used for the 
+snowfall mechanism research and the snow enhancement 
+seeding simulation (Lin et al. 2007; Xiao et al. 2015; Wei 
+et al. 2024). One of the studies is Lin et al. (2007) used the 
+MM5 (Mesoscale Model 5) model to study a long-duration 
+snowfall process in North China, pointing out that the main 
+microphysical processes simulated by Goddard microphys-
+ics scheme is deposition, aggregation, and Bergeron process 
+(consuming liquid water), while by Reisner microphys-
+ics scheme includes deposition and automatic conversion 
+of ice. Shi et al. (2017) simulated the seeding effects of 
+a heavy snowfall process in the spring of Beijing, show-
+ing that the growth of snow particles is promoted mainly 
+through deposition, automatic conversion of ice, riming of 
+snow with cloud, and aggregation in the early stage of seed-
+ing, while predominantly through deposition and aggre-
+gation of ice-phase particles after the consumption of the 
+supercooled water. Xiao et al. (2015) explored the influence 
+of CCN (Cloud Condensation Nuclei) and IN (Ice Nuclei) 
+on the microphysical process of mixed-phase topographic 
+cloud, and emphasized that hygroscopic aerosols reduce the 
+size of ice particles and suppress the riming process, but 
+can promote the growth of snow by enhancing the Bergeron 
+process. These researches have explored the microphysical 
+transformation of typical snowfall events and highlighted 
+conversion processes involving liquid or supercooled 
+water. Yang et al. (2024) conducted an in-depth analysis 
+of the supercooled water layer in the warm conveyor belt 
+over North China by combining aircraft observations and 
+the numerical simulation, and found that abundant super-
+cooled water directly affects precipitation formation, espe-
+cially playing a key role in processes such as riming and 
+aggregation growth of ice. Sun et al. (2026) analyzed the 
+supercooled water conversion process during a snowfall in 
+North China using observations and models, and further 
+pointed out the role of supersaturated water vapor in snow-
+fall formation.
+In light of current research progress, most studies focus 
+on revealing the formation mechanism of heavy snow-
+fall, while fewer studies pay attention to light or moderate 
+snowfall events suitable for artificial snowfall enhance-
+ment. Moreover, the multi-scale conversion processes of 
+atmospheric water in various stages of snowfall have not 
+been thoroughly investigated. Furthermore, research into 
+the microphysical process of supercooled water and snow 
+during the light-to-moderate snowfall and the role of super-
+cooled water in snow enhancement remains insufficiently 
+explored.
+North China is one of the regions with the most severe 
+water resource scarcity in China, where perennial drought 
+persists (Shi et al. 2017). Since the 21 st century, the drought 
+trend has further intensified (Zhou et al. 2025). To miti-
+gate the drought and water shortage crisis in North China, 
+weather modification acts as an effective supplementary 
+approach for water resource development and utilization 
+(Zhao et al. 2026) in addition to large-scale water transfer 
+projects represented by the South-to-North Water Diver-
+sion Project. Furthermore, as a core agricultural produc-
+tion region in China, North China has substantial practical 
+demand for artificial snowfall enhancement operations to 
+maintain agricultural production capacity and support eco-
+logical restoration. Given its crucial geographical location 
+and substantial demand for water resources, the cloud and 
+precipitation conversion mechanism and atmospheric-water 
+resource development in North China have attracted the 
+long-term attention of many scholars (Wang, 1995; Lin et 
+al. 2007; Li et al. 2017; Shi et al. 2017; Huang et al. 2020). 
+This study will focus on a light-to-moderate winter snow-
+fall event occurring in North China, deeply analyze the 
+Page 3 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+macro-physical conversion process of water vapor-hydro-
+meteors-precipitation and the microphysical mechanisms 
+governing snow and supercooled water, preliminarily per-
+form the numerical seeding experiments of artificial snow-
+fall enhancement, and summarize the conceptual model of 
+atmospheric water conversion of snowfall event. This inves-
+tigation is intended to address the limitations regarding the 
+stage-dependent mechanisms of light-to-moderate snowfall, 
+and clarify the role of supercooled water in snowfall evo-
+lution, thereby providing scientific support for the rational 
+development and utilization of cloud water resources.
+The remainder of this paper is arranged as follows: Sec-
+tion 2 introduces the snowfall process and research meth-
+ods. Section 3 quantitatively analyzes the mechanism of 
+atmospheric water conversion and the microphysics pro-
+cesses related to supercooled water and snow during the 
+snowfall process. The discussion and conclusion are drawn 
+in Sect. 4 and Sect. 5.
+2 Snowfall Process and Research Methods
+2.1 Snowfall Process and Weather Background
+Wide-ranging light-to-moderate and locally heavy snowfall 
+occurred on 09 February 2023 over Hebei Province in North 
+China. The maximum snowfall (7.4 mm) was recorded at 
+Pingshan (PS) and Jingxing (JX) meteorological stations in 
+the southwest (Fig. 1a). The accumulated precipitation of 
+24-h showed that the snowfall is predominantly distributed 
+in the mountainous areas with relatively high altitude (Figs. 
+1a and b) and gradually decreases from west to east.
+The snowfall began before dawn of 09 February and dis-
+sipated at night. The snowfall area was gradually expanding 
+from southwest to northeast (Fig. 2). Snowfall intensity was 
+higher in the morning and before dawn, concentrated in the 
+west, and weakened in the afternoon, with the center shift-
+ing to the northeast.
+The 850-hPa synoptic circulation and 700-hPa water 
+vapor flux (Fig. 3), derived from ERA5 data with a hori-
+zontal resolution of 0.25°×0.25°, indicate that this snow-
+fall event is jointly influenced by an eastward-moving low 
+trough, northerly cold air, and southeasterly water vapor 
+transport.
+During the snowfall process, Hebei Province is consis-
+tently controlled by a “cold tongue” (Fig. 3a). In the morning 
+and before dawn of 09 February, when the snowfall is rela-
+tively intense, Hebei Province is located in front of trough 
+(Fig. 3a), accompanied by southeasterly strong water vapor 
+transport that is forced to rise by the terrain (Fig. 3b). From 
+the afternoon to the night, the low trough moves eastward to 
+the eastern Hebei Province, the water vapor transport shifts 
+to the western direction from high to low altitude, and the 
+snowfall gradually weakens eastward (Figs. 3c and d).
+2.2 Model Introduction and Configuration
+To further explore the physical mechanism of snowfall 
+formation and atmospheric water conversion, numerical 
+simulation is conducted on “02·09” snowfall case. The sim-
+ulation employs the three-dimensional cloud-seeding model 
+developed by Liu et al. (2016), which is based on the WRF 
+(Weather Research and Forecasting model) framework. 
+Specifically, the WRF v4.2 coupled with the two-moment 
+CAMS (Chinese Academy of Meteorological Sciences) 
+microphysics scheme (Chen et al. 2004; Gao et al. 2011) 
+is adopted. This version integrates a cold cloud seeding 
+module in the CAMS scheme, enabling direct simulation 
+of multiple nucleation processes of ice induced by silver 
+iodide (AgI) seeding, as well as microphysical conversion 
+processes between artificial ice and various hydrometeors 
+(Liu et al. 2021, 2023a, b). The scheme incorporates 31 
+Fig. 1 (a) Accumulated snowfall 
+(units: mm) from 0000 LST 09 
+Feb. to 0000 LST 10 Feb. 2023. 
+National meteorological sta-
+tions are marked by circles. The 
+labels denote the Jingxin (JX), 
+Pingshan (PS), and Luancheng 
+(LC) stations, respectively. (b) 
+Terrain height (units: m) of Hebei 
+Province in North China
+ 
+34 Page 4 of 23
+S. Shujing et al.
+microphysical conversion processes associated with natural 
+clouds, 5 AgI-related microphysical processes, and 9 artifi-
+cial ice-related microphysical processes.
+The simulation configures three one-way nesting domains. 
+Resolutions of 9 km, 3 km, and 1 km with corresponding grid 
+numbers 360 × 360, 580 × 661, and 901 × 901 are used for 
+D01, D02, and D03 from outside to inside. The three domains 
+are all set to 47 vertical levels. CMA-GFS data available 
+every 3 h with 0.25° × 0.25° resolution on 40 vertical levels is 
+used as the initial and boundary conditions to drive the simu-
+lation, lasting for 36 h from 2000 LST 8 February (1200 UTC 
+8 February) to 0800 LST 10 February (1000 UTC 8 Febru-
+ary) 2023. Cumulus parameterization scheme is not activated 
+in D02 and D03. The unified parameterization schemes are 
+adopted in the three domains, namely RRTMG longwave 
+radiation scheme (Iacono et al. 2008), RRTMG shortwave 
+radiation scheme, Noah-MP land surface scheme (Niu et al. 
+2011), MYNN boundary layer scheme (Nakanishi and Niino 
+2006), CAMS microphysical scheme and Kain-Fritsch cumu-
+lus convection scheme (Kain and John, 2004).
+2.3 Data and Methodology
+2.3.1 Data
+In addition to meteorological stations data for character-
+izing snowfall distribution, ERA5 data for weather back-
+ground analysis, and CMA-GFS data for model driving, this 
+study adopts a variety of datasets to verify the reliability of 
+numerical simulation results, including gridded precipita-
+tion data product, weather radar product, micro rain radar 
+data, K-band radar data, and disdrometer data.
+Product from the China Meteorological Administration 
+Multisource Precipitation Analysis System (CMPAS) is used 
+to verify the precipitation simulation. This fusion product 
+integrates ground rain-gauge station data, radar data, and sat-
+ellite data (Sun et al. 2020), and provides hourly precipitation 
+with a high spatial resolution of 0.01° × 0.01° across China. 
+Employing advanced techniques such as bias correction and 
+data fusion, the CMPAS achieves regional data quality that 
+surpasses comparable international products (Shen et al. 
+Fig. 2 Special distribution of hourly precipitation (units: mm h–1) at 0200 LST (a), 0700 LST (b), 1000 LST (c), 1200 LST (d), 1600 LST (e), 2100 
+LST (f) 09 Feb. 2023. National meteorological stations are marked by circles
+ 
+Page 5 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+2014). With the dataset is well-suited for detailed precipi-
+tation analysis. Moreover, Chen et al. (2016) demonstrated 
+that CMPAS data effectively captures the characteristics of 
+hourly precipitation, thus providing reliable information for 
+hydrological applications and meteorological research.
+The data used to verify the radar reflectivity simula-
+tion includes three types. The composite reflectivity data is 
+Weather Radar Network Products (Version 3.0) with spatial 
+resolution of 0.01°×0.01° and time resolution of 10 min, 
+which is developed by the CMA. The data of cloud radar 
+and micro-rain radar, which are used to verify the spatio-
+temporal distribution and vertical characteristics of the 
+cloud system is from Cloud-Physics Super Observation Sta-
+tion (114.6°E, 37.9°N) located in Luancheng, Hebei Prov-
+ince. Cloud radar is Ka-band millimeter-wave cloud radar, 
+conducts vertical detection with 1 min time resolution. 
+Featuring high sensitivity and high spatiotemporal reso-
+lution, the radar can not only detect the macro and micro 
+characteristics of cloud particles, but also be applied to 
+the macroscopic structure observation and microphysical 
+parameter retrieval of weak precipitation and snowfall sys-
+tems. Micro-rain radar is a K-band vertically pointing radar. 
+It retrieves particle size spectra using the empirical relation-
+ship between precipitation fall velocity and particle diam-
+eter. Based on the particle size distribution, radar reflectivity 
+factor, precipitation intensity, and water content at different 
+heights (150 ~ 4650 m with a vertical resolution of 150 m) 
+can be calculated (Wang et al. 2023).
+The snow particle size is measured using a DSG5 laser-
+optical disdrometer. This instrument operates on a mea-
+surement principle like that of the well-established OTT 
+Parsivel2 disdrometer (Loffler-Mang and Joss 2000), where 
+Fig. 3 850-hPa synoptic circulation (temperature (shaded and red con-
+tours, units: ℃), potential height (black contours, units: gpm), and 
+horizontal winds (blue vectors, units: m s–1), left column) and 700-hPa 
+water vapor flux (shaded and vectors, units: kg m–1 s–1, right column) 
+on 09 Feb. 2023: (a, b) 0800 LST, (c, d) 1400 LST. The gold outline 
+represents the boundary of Hebei Province
+ 
+34 Page 6 of 23
+S. Shujing et al.
+particles are characterized as they pass through a 54 cm2 flat 
+laser beam. It classifies particles into 32 diameter bins with 
+0.2 ~ 25.0 mm at a 1 min sampling interval.
+2.3.2 Diagnostic Method of Atmospheric Water Conversion
+The diagnostic method of water vapor-hydrometeor-precip-
+itation conversion is based on Huang et al. (2016) and Shen 
+et al. (2021):
+M icss = Qvl + Qvac + Es (1)
+Ps = Qhl + Qhac + M icss (2)
+Equation (1) describes the water vapor-hydrometeor con-
+version. The three terms in the right of Eq. (1) are moisture 
+sources. Where the Qvl, Qvac, and Es are respectively local 
+water vapor variation term, water vapor flux divergence term 
+and land surface evaporation term, which provide the water 
+vapor for hydrometeor formation. M icss donates the net 
+microphysical conversion term, quantifying the net transfor-
+mation rate of water vapor and hydrometeors. Equation (2) 
+describes the hydrometeor-precipitation conversion. Three 
+terms in the right of Eq. (2) are macro sources of hydromete-
+ors, which facilitate precipitation formation. Qhl and Qhac 
+are respectively local hydrometeor variation term and hydro-
+meteor flux convergence term. Ps is the surface precipita-
+tion. The unit of each term in equations are mm h–1.
+2.3.3 Microphysical Processes of Supercooled Water and 
+Snow
+Equations (3) and (4) are microphysical conversion equa-
+tions of supercooled water and snow in the CAMS micro-
+physics scheme. Supercooled water-related microphysical 
+processes (Eq. (3)) include condensation ( Rsvc), auto-
+conversion to raindrop ( Racr ), homogeneously freeze 
+to ice ( Raci), collection by raindrop ( Rccr ), riming with 
+snow ( Rccs), riming with graupel ( Rccg ), and consuming 
+for ice multiplication ( Rpci). Snow-related microphysics 
+processes (Eq. (4)) incorporate four source terms (riming 
+with cloud droplets ( Rccs), auto-conversion of ice ( Rais
+), aggregation with ice ( Rcis), and deposition ( Rsvs)) and 
+four sink terms (collection by rain droplets ( Rcsr ), collec-
+tion by graupel ( Rcsg ), auto-conversion to graupel ( Rasg ), 
+and melting to rain ( Rmsr )).
+∂Qc
+∂t = Rsvc − Racr − Raci− Rccr − Rccs − Rccg − Rpci (3)
+∂Qs
+∂t = Rccs + Rais + Rcis + Rsvs− Rcsr − Rcsg − Rasg − Rmsr (4)
+3 Results
+3.1 Simulation Verification
+3.1.1 Precipitation
+According to the spatiotemporal evolution of precipitation 
+(Fig. 2), the snowfall is divided into three stages: develop-
+ment stage (0200 ~ 0800 LST), mature stage (0800 ~ 1400 
+LST), and dissipation stage (1400 ~ 2300 LST).
+Figure 4 shows the comparison of simulation and 
+observation of the precipitation in each stage. During the 
+development stage, the precipitation is concentrated in the 
+western high-altitude area and the southern area. The spa-
+tial distribution pattern and snowfall intensity are generally 
+consistent (Figs. 4a and d). However, the simulated intensity 
+is stronger in local mountainous areas may be affected by 
+the terrain. The precipitation areas during the mature stage 
+expanded to the northeast, basically covering the whole 
+Hebei Province. The northern snowfall simulation is slightly 
+stronger (Figs. 4b and e), which may also result from ter-
+rain influences. During the dissipation stage, the snowfall 
+area is mainly located in the central and northern areas, and 
+the snowfall intensity and spatial distribution are essentially 
+consistent (Figs. 4c and f).
+3.1.2 Radar Reflectivity
+The precipitation echoes during the development stage are 
+mainly distributed in the western and southern Hebei (Figs. 
+5a and d). Moreover, the echoes during the mature stage 
+(Figs. 5b and e) and the dissipation stage (Figs. 5c and f) are 
+distributed in the whole Hebei Province and the northern 
+area respectively. During the whole snowfall process, the 
+reflectivity of simulation and observation is lower than 30 
+dBZ, which is a typical stratiform cloud echo. The model 
+well reproduces the intensity and spatiotemporal evolution 
+of the cloud system during this process.
+The simulation results of clouds are verified using 
+cloud radar (Fig. 6a) and micro-rain radar (Fig. 6b) at 
+Luancheng Station further. The results show that from 
+0200 LST to 1400 LST, the cloud top height is mainly 
+located about 3.5 ~ 5 km. The reflectivity is lower than 
+25 dBZ, which shows the typical stratiform cloud char-
+acteristics. The stronger echo period is concentrated at 
+0100 ~ 0600 LST, and then weakens gradually. The micro-
+rain radar shows that the precipitation basically ended 
+after 1300 LST (Fig. 6b). The simulation of reflectivity is 
+slightly higher in the beginning of the precipitation, while 
+the cloud top height and echo intensity evolution during 
+the other periods better reproduces the evolution process 
+of the cloud (Fig. 6c).
+Page 7 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+3.1.3 Snow Particle Size Distribution
+In the CAMS microphysics scheme, the snow particle size 
+distribution is assumed to follow a generalized Gamma 
+distribution (unimodal skewed distribution), which lies 
+between an exponential distribution and a normal distri-
+bution (Hu and Yan 1986). The spectral shape is given as 
+follows:
+dNs = N0s · Ds · exp(−λ sDs)dDs (5)
+Based on snow particle size distribution, the spectral param-
+eters are derived as:
+λ s = (6 · AmsNs/Qs)0.5,N0s =6· Ams · N 2 s /Qs (6)
+Where Ams = ms/D2 s , which is set to 0.003 g cm−2, λ s 
+denotes the slope parameter, N0s denotes the intercept 
+parameter. ms, Ds, Qs, and Ns are the quality, diameter, 
+mixing ratio and number concentration of snow particles, 
+respectively.
+Figure 7 shows the hourly observed and simulated snow 
+particle size distributions at Luancheng Station. It can be 
+clearly seen that the snow particle size distribution during 
+this snowfall event is dominated by a unimodal skewed 
+pattern. Snow particles are mainly concentrated in the 
+small-particle segment with a diameter below 1 mm, and 
+the maximum particle diameter can reach approximately 
+2 mm. The model well reproduces the spectral distribution 
+characteristics of snow particles. In particular, the simu-
+lated spectral shape, peak, and evolution agree well with the 
+observations. Nevertheless, the simulated number concen-
+tration of small particles is slightly higher than the actual 
+observation in some periods, and the model fails to capture 
+the large-particle end of the spectrum.
+Naturally, certain discrepancies exist between simulation 
+results and observations in terms of details. For instance, 
+deviations are found in the local spatial distribution and 
+magnitude of simulated snowfall (Fig. 2). These may stem 
+from the high terrain-sensitivity of the model. In addition, 
+gridded precipitation product merged from observations for 
+model validation adopt interpolation and smoothing tech-
+niques. The aforementioned reasons may give rise to locally 
+amplified simulated forcing. Nevertheless, the model suc-
+cessfully reproduces the spatiotemporal evolution (con-
+centrates over western high-altitude and southern areas, 
+Fig. 4 The spatial distribution of precipitation (units: mm) of observation (top row) and simulation (bottom row) during the development stages 
+(a,d), mature stage (b,e), and dissipation stage (c, f)
+ 
+34 Page 8 of 23
+S. Shujing et al.
+Fig. 6 Time evolution of vertical 
+profiles of cloud radar, micro-rain 
+radar, and simulated radar reflec-
+tivity (unit: dBZ) at Luancheng 
+Station from 0200 LST 09 Feb. to 
+0000 LST 10 Feb. 2023
+ 
+Fig. 5 Spatial distribution of observation (top row) and simulation (bottom row) of radar composite reflectivity (unit: dBZ) during the develop-
+ment stage (a, d), mature stage (b, e), and dissipation stage (c, f)
+ 
+Page 9 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+expands northeastward across Hebei Province, distributed 
+in central-northern regions) and relative intensity (Snowfall 
+is mainly distributed over the western and northern moun-
+tainous areas) of the snowfall event. It is precisely for the 
+purpose of comprehensively verifying the plausibility of the 
+model simulation that multi-source observational datasets 
+are utilized, including meteorological station data, gridded 
+precipitation products, weather radar products, as well as 
+local observations from cloud radar, micro-rain radar and 
+disdrometers. These datasets are used to verify both macro- 
+and micro-properties of this snowfall process. The valida-
+tion results demonstrate the reliability of the sequence of 
+key snowfall stages and major hydrometeor characteristics.
+To sum up, the simulation of the precipitation and cloud 
+evolution, and the snow particle size distribution of this 
+snowfall process are relatively consistent with observation, 
+indicating the simulation results are reasonable.
+3.2 Spatiotemporal Distribution Characteristics of 
+Hydrometeors
+Based on the simulation results, the spatial distribution char-
+acteristics of the vertically integrated hydrometeors during 
+the three stages of snowfall process are further explored 
+(Figs. 8). During the development stage, the supercooled 
+water is the most abundant, mainly distributed in the west-
+ern and southern regions of Hebei Province (Fig. 8a). Nearly 
+all of the liquid water are cloud droplets, with no raindrops 
+(not shown). The supercooled water during the mature stage 
+is obviously rarer (Fig. 8b), and during the dissipation stage 
+is somewhat distributed in the northern area of Hebei Prov-
+ince (Fig. 8c). The ice-phased hydrometeors are mainly 
+including ice (Figs. 8d-f) and snow (Figs. 8g-i). The grau-
+pel content remains relatively low (Figs. 8j-l), only sparsely 
+distributed during the development and mature stages.
+The evolution of the vertical profile of hydrometeors 
+overlaying temperature is further shown (Fig. 9). The tem-
+perature is basically below 0℃ during the whole process. 
+The supercooled water (Fig. 9a) is mainly distributed below 
+6 km, with the most content during the early development 
+stage. Supercooled water is mainly distributed below 3 km 
+during the mature stage. This snowfall process is basically 
+no rain water, indicating that the droplet particles are rela-
+tively small. Ice (Fig. 9b) and snow (Fig. 9c) are mainly 
+distributed below 12 km, and the content of snow particles 
+is much higher than that of other hydrometeors. The graupel 
+Fig. 7 Comparison of observed and simulated particle size distributions of snow at Luancheng Station on (a) 0500 LST, (b) 0600 LST, (c) 0700 
+LST, (d) 1100 LST, (e) 1200 LST, (f) 1300 LST. Blue dots and black curve are respectively represent observation and simulation
+ 
+34 Page 10 of 23
+S. Shujing et al.
+ 
+Page 11 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+(Fig. 9d) is mainly distributed below 3 km. Maximum of 
+mixing ratio appears in the early development stage, after 
+which the content gradually decreases.
+3.3 Characteristics of Atmospheric Water 
+Conversions
+In order to explore the physical mechanism of snow-
+fall formation, the analysis of water vapor-hydrometeor-
+precipitation conversion in the snowfall areas (more than 
+0.01 mm h–1) is deeply conducted. In the process of hydro-
+meteors formation (Eq. (1)), water vapor flux convergence 
+Qvac (Fig. 10d) and local water vapor consumption Qvl 
+(Fig. 10a) are the main sources of moisture for hydromete-
+ors to form during the development stage. Particularly, the 
+Qvac with faster rate in the high-altitude of precipitation 
+area provides moisture for hydrometeor formation through 
+microphysics process (Fig. 10g). The water vapor for hydro-
+meteor generation during the mature stage mainly comes 
+from the local consumption of water vapor Qvl (Fig. 10b) 
+and water vapor flux convergence Qvac (Fig. 10e), while 
+the dissipation stage mainly comes from the Qvl (Fig. 10c). 
+The surface evaporation rate Es is very weak during the 
+whole process, and the contribution to moisture is basically 
+ignored (not shown).
+In the process of precipitation formation (Eq. (2)), the 
+microphysics conversion (Fig. 11g) provides the most 
+hydrometeors for surface precipitation during the devel-
+opment stage. The contribution of local hydrometeor con-
+sumption Qhl to precipitation is negative (Fig. 11a). The 
+hydrometeors are mainly divergence in the precipitation 
+area (Fig. 11d), while hydrometeor flux convergence Qhac 
+in the western Hebei Province has positive contribution to 
+precipitation. During the mature and dissipation stages, the 
+contribution rate of microphysics conversion term (Figs. 
+11h and i) decreases, while the positive contributions of 
+local consumption (Figs. 11b and c) and hydrometeor flux 
+convergence (Figs. 11e and f) increase to surface precipita-
+tion. The results show that the water vapor related processes 
+are very important in the early stage of snowfall. However, 
+the formation and accumulation of hydrometeors and the 
+transport of hydrometeors also have a significant impact on 
+the snowfall maintenance.
+3.4 Microphysics Conversion Characteristics of 
+Supercooled Water and Snow
+For supercooled water and snow, the spatial distribution of 
+the vertically integrated microphysics conversions in the 
+precipitation area are shown (Figs. 12 and 13).
+During the development stage, the initial content of 
+supercooled water is abundant. The supercooled water in 
+some areas is generated through the condensation process, 
+and is consumed by evaporation process in the most areas 
+(Fig. 12a). On the contrary, the supercooled water is mainly 
+consumed by snow through collection (Fig. 12d), and 
+slightly consumed by graupel through the riming process 
+(Fig. 12g). The content of supercooled water is significantly 
+reduced after a few hours. During the mature and dissipa-
+tion stage, the content of supercooled water is low. In the 
+precipitation area, it is mainly generated by condensation 
+process (Figs. 12b and c) and consumed by snow collection 
+(Figs. 12e and f).
+During the development stage, snow in the precipita-
+tion area is mainly generated through four types of micro-
+physics processes, including snow deposition (Fig. 13d), 
+auto-conversion of ice (Fig. 13j), riming of snow and super-
+cooled water (Fig. 13a), and aggregation of snow and ice 
+(Fig. 13g). We can see intuitively (Figs. 14i and j) that at 
+this stage, deposition contributes over 40% to snow forma-
+tion, followed by auto-conversion of ice, and the contribu-
+tion of rime accretion of supercooled water to snow ranges 
+from 5% to 15%. In the whole precipitation area during the 
+mature stage, the snow generation is dominated by deposi-
+tion process, the contribution of which is more than 55% 
+(Fig. 14j). The rates of snow collecting supercooled water 
+and ice (Figs. 13e and h) are weakened, while the auto-con-
+version of ice (Fig. 13k) is still the most important process 
+of generating snow except deposition. During the dissipa-
+tion stage, the deposition in the precipitation area (Fig. 13c) 
+and the auto-conversion of ice (Fig. 13l) are still the main 
+sources for the formation of snow. The riming with super-
+cooled water (Fig. 13f) and the aggregation of ice (Fig. 13i) 
+also have a slight contribution to the formation of snow, 
+with contribution proportions of 5 ~ 15% and 3 ~ 6% respec-
+tively (Fig. 14j).
+The vertical distribution characteristic of supercooled 
+water and snow conversion is further explored (Fig. 14). 
+During a 4-h period in the early development stage, super-
+cooled water below the 2.5 km is mainly generated by 
+condensation (Fig. 14a), while above 2.5 km is mainly con-
+sumed by evaporation. During the same period of the same 
+Fig. 8 Spatial distribution of ISCW (vertically integrated supercooled 
+water) (top row), IICE (vertically integrated ice) (second row), ISNOW 
+(vertically integrated snow) (third row), and IGRAUPEL (vertically 
+integrated graupel) (bottom row) (units: mm): development stage (a, 
+d, g, j), mature stage (b, e, h, k), and dissipation stage (c, f, i, l)
+34 Page 12 of 23
+S. Shujing et al.
+height range, snow deposition (Fig. 14d) and ice deposition 
+(Fig. 14h) reach the maximum, indicating consumption 
+of supercooled water (evaporation) and promotion of ice-
+phased hydrometeor deposition. The aforementioned results 
+are indicative of characteristics analogous to the Bergeron 
+process. Within the corresponding altitude range during 
+the same period, the riming of snow and supercooled water 
+(Fig. 14b), the aggregation of snow and ice (Fig. 14f), and 
+the auto-conversion of ice (Fig. 14g) all reach a maximum. 
+These processes promote the rapid consumption of super-
+cooled water and the fast increase of snow (Fig. 9).
+During the later development, mature, and dissipation 
+stages, a small quantity of supercooled water is generated in 
+the height layer below 6 km through the condensation pro-
+cess (Fig. 14a), and is consumed by snow collection (Fig. 
+14b). Snow deposition (Fig. 14d) is mainly distributed in 
+the 2.5 ~ 10 km. The ice auto-conversion process (Fig. 14g) 
+is predominantly distributed within the ice-forming region 
+below 10 km altitude (Fig. 14h), whereas the aggregation of 
+snow and ice (Fig. 14f) occurs primarily within a shallow 
+layer below 6 km.
+4 Discussion
+Based on the configuration in Sect. 2.2, the numerical simu-
+lations of AgI seeding for supercooled water, totally 12 ideal 
+sensitivity tests for the seeding rates, seeding heights, seeding 
+duration, and seeding locations are set (Table 1). According 
+to the foregoing analysis, supercooled water is abundant 
+during the development stage of snowfall (0300 LST ~ 0800 
+LST). Therefore, cold cloud seeding of AgI is implemented 
+at the early development stage when supercooled water is 
+relatively concentrated, with the initial seeding time set to 
+0300 LST. On this basis, areas with supercooled water dis-
+tribution are randomly selected to conduct ideal linear-track 
+seeding similar to aircraft operations, here we select the seg-
+ment between “A” (113.50°E, 36.50°N) to “B” (113.72°E, 
+37.25°N) as the seeding trajectory (Fig. 15a). The seeding 
+time is determined according to the distance of the seed-
+ing trajectory and the flight speed, with a seeding duration 
+of approximately 7 min. Accordingly, the seeding period is 
+defined from 0300 LST to 0307 LST.
+After determining the seeding trajectory and seeding 
+time, a series of sensitivity experiments are carried out. The 
+seeding rate 2.26 g s–1, 9.04 g s–1, and 90.4 g s–1 are equiva-
+lently burning 8, 32, and 320 flame strips of AgI (125 g per 
+strip) respectively. The seeding heights are set to 2000 m, 
+2300 m, 2600 m (baseline setup), and 2900 m, where super-
+cooled water along the trajectory is mainly distributed in 
+the altitude of 1 ~ 3 km (− 4 ~ − 12 ℃). The seeding dura-
+tion is designed by extending the baseline 7 min to 14 min, 
+21 min, and 28 min, respectively. The seeding locations are 
+randomly chosen based on the distribution of supercooled 
+water enrichment regions, here are the segments between 
+“C” (113.70°E, 36.30°N) to “D” (113.92°E, 37.05°N) (Fig. 
+Fig. 9 Time evolution of vertical 
+profiles of the temperature (units: 
+℃) and the mixing ratio (units: 
+g kg–1) of supercooled water (a), 
+ice (b), snow (c), and graupel 
+(d) (development stage, mature 
+stage, and dissipation stage are 
+during 0200~0800 LST, 0800 ~ 
+1400 LST, and 1400~2300 LST, 
+respectively)
+ 
+Page 13 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+15j), “E” (113.80°E, 38°N) to “F” (114.02°E, 38.75°N) (Fig. 
+15k), and “G” (114°E, 38°N) to “H” (114.22°E, 38.75°N) 
+(Fig. 15l).
+The results of seeding simulations show that the AgI can 
+increase the surface precipitation in a certain area to vary-
+ing degrees (Table 2). After the end of seeding, the maxi-
+mum precipitation enhancement ratio decreases and then 
+increases with time. With the increase of seeding rate, the 
+maximum precipitation enhancement ratio decreases and 
+then increases in the first 3.5 h, and increases with the seed-
+ing rate after 3.5 h. The spatial distribution of precipitation 
+variation at 4.5 h after seeding (Figs. 15a-c) shows that 
+dominated by prevailing southwesterly winds, the snow-
+fall enhancement induced by cloud seeding mainly occurs 
+to the east of the seeding area, namely in southern Hebei 
+Province. As the seeding rate increased, the maximum pre-
+cipitation enhancement effect becomes progressively more 
+pronounced. Conversely, the magnitude of precipitation 
+Fig. 10 Spatial distribution of vertically integrated macro-physical 
+process (units: mm h–1) related to water vapor-hydrometeor conver-
+sion in different stages: (a-c) local water vapor variation term Qvl, 
+(d-f) water vapor flux convergence term Qvac, and (g-i) net micro-
+physical conversion term M icss (net generation rate of hydrometeor) 
+at 0300 LST 09 Feb. (left column), 0900 LST 09 Feb. (middle col-
+umn), and 2000 LST 09 Feb. (right column)
+ 
+34 Page 14 of 23
+S. Shujing et al.
+ 
+Page 15 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+reduction extremes also intensifies, accompanied by an 
+expansion of the precipitation-suppressed areas. In terms of 
+seeding duration (Figs. 15g-i), longer seeding periods lead 
+to more pronounced snowfall enhancement in the late stage, 
+while the local snowfall reduction rate also increases. These 
+two types of effects operate via similar physical mecha-
+nisms, namely increasing the seeding dosage or extending 
+the seeding duration continuously replenishes ice, result-
+ing in a more significant impact on the subsequent snowfall 
+process. In the seeding height experiments, the initial maxi-
+mum snowfall enhancement rate decreases with increas-
+ing height, while the late-stage effect shows a continuous 
+enhancement over time at higher altitudes (Figs. 15d-f). This 
+Fig. 11 Spatial distribution of vertically integrated macro-physical 
+process (units: mm h–1) related to hydrometeor-precipitation conver-
+sion in different stages: (a-c) local hydrometeor variation term Qhl, 
+(d-f) hydrometeor flux convergence term Qhac, (g-i) net microphysi-
+cal conversion term M icss (net generation rate of hydrometeor), and 
+(j-l) surface precipitation term Ps at 0300 LST 09 Feb. (left column), 
+0900 LST 09 Feb. (middle column), and 2000 LST 09 Feb. (right 
+column)
+Fig. 12 Spatial distribution of vertically integrated microphysical pro-
+cesses (units: mm h–1) related to supercooled water in different stages: 
+(a-c) condensation, (d-f) riming of supercooled water with snow, and 
+(g-i) riming of supercooled water with graupel at 0300 LST 09 Feb. 
+(left column), 0900 LST 09 Feb. (middle column), and 2000 LST 09 
+Feb. (right column)
+ 
+34 Page 16 of 23
+S. Shujing et al.
+ 
+Page 17 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+may be attributed to the lower corresponding temperatures 
+(about − 12 ℃), which constitute a more favorable tem-
+perature range for AgI nucleation and are more favorable 
+for ice growth and subsequent precipitation development. 
+In terms of seeding locations (Figs. 15j-l), the selection of 
+Fig. 13 Spatial distribution of vertically integrated microphysical pro-
+cesses (units: mm h–1) related to snow in different stages: (a-c) riming 
+of snow with supercooled water, (d-f) snow deposition, (g-i) aggrega-
+tion of snow with ice, and (j-l) auto-conversion of ice at 0300 LST 09 
+Feb. (left column), 0900 LST 09 Feb. (middle column), and 2000 LST 
+09 Feb. (right column)
+Fig. 14 Time evolution of vertical profiles of microphysical conver-
+sion related to supercooled water and snow during different stages: 
+(a) cloud condensation, (b) riming of supercooled water with snow, 
+(c) riming of supercooled water with graupel, (d) snow deposition, (e) 
+riming of snow with supercooled water, (f) aggregation of snow with 
+ice, (g) auto-conversion of ice, (h) ice deposition and the time series of 
+regional average microphysical conversion rates of snow sources over 
+snowfall area (unit: mm h-1) (i) and contribution proportions of each 
+source (unit: %) (j) from 0200 LST 09 Feb. to 0000 LST 10 Feb. 2023
+ 
+34 Page 18 of 23
+S. Shujing et al.
+different trajectories has a significant impact on the maxi-
+mum snowfall enhancement ratio. For example, the maxi-
+mum enhancement rate in the ST10 reaches up to 69.4%, 
+while in the ST11 and ST12 experiments within 5 h is only 
+16.2%. This is because the environmental and cloud condi-
+tions vary more significantly at different seeding locations, 
+which indicates that the explicit selection of supercooled 
+water zones may have a greater impact on seeding effects 
+than seeding rate, duration, and height.
+The existence of supercooled water in snowfall cloud 
+systems has been confirmed by numerous observations 
+(Borys et al. 2000, 2003; Chen et al. 2018; Gehring et al. 
+2020; Yan et al. 2023), and our results reflect the feasibil-
+ity of artificial precipitation enhancement by seeding with 
+supercooled water in the early stage of the process of 
+light-to-moderate snowfall. Although detailed discrepan-
+cies between numerical simulations and observations may 
+produce biases between simulated seeding results and real 
+effects, all seeding sensitivity experiments are performed 
+based on the identical natural cloud and precipitation con-
+ditions. Therefore, the differences in snow enhancement 
+effects among various seeding configurations are compara-
+ble and of reference value. Actual snow enhancement opera-
+tions are mainly targeted at light-to-moderate precipitation 
+processes. The findings regarding seeding dosage, seeding 
+height, seeding duration and seeding location within super-
+cooled liquid water regions help improve the guidance for 
+actual operational activities. For instance, a higher seeding 
+dosage does not always yield better effects, seeding height 
+has a pronounced impact on actual operational results, and 
+accurately locating the optimal seeding area within super-
+cooled liquid water regions is likely more critical in practical 
+operations. However, the seeding design in our numerical 
+simulation experiments is mainly based on idealized condi-
+tions. For example, the actual burning rate of AgI flares is 
+not taken into account, and it is assumed that the seeding 
+agent can be accurately dispersed to the target location. In 
+actual aircraft operations, the seeding release rate may fail to 
+reach the ideal value, and there is also a risk of aircraft icing 
+in supercooled liquid water regions. In addition, the number 
+of our numerical simulation experiments are still limited. 
+The optimize seeding dosage, seeding height, seeding dura-
+tion time, and seeding locations should be determined based 
+on more sensitivity tests. The actual seeding effect is need 
+further field experiments and observations to verify.
+5 Summary and Conclusion
+A light-to-moderate snowfall process in North China is simulated 
+by WRF model coupled with the CAMS microphysics scheme 
+and a detailed cold-cloud seeding module. On the basis of veri-
+fying the simulation results with multi-source observations, 
+including ground rain-gauge station, weather radar, micro-rain 
+radar, cloud radar, and disdrometer, the macrophysics conver-
+sion characteristics of atmospheric water and the microphysics 
+conversion characteristics of supercooled water and snow dur-
+ing the development, mature, and dissipation stages of snowfall 
+are explored. Combined with the weather conditions, the dif-
+ferences of water vapor-hydrometeor-precipitation conversion, 
+hydrometeor distribution, as well as supercooled water and 
+snow microphysics transformation are compared. The effect of 
+precipitation enhancement after seeding for supercooled water 
+in the early of development stage is discussed. The conceptual 
+model integrating synoptic conditions and atmospheric water in 
+each stage of snowfall is summarized (Fig. 16). The following 
+conclusions are mainly obtained:
+(1) During the development stage, Hebei Province is located 
+in front of the trough, controlled by cold tongue, accom-
+panied with the southeast water vapor transport and the 
+terrain uplift. Precipitation is mainly distributed in the 
+western mountainous areas. Water vapor flux conver-
+gence and local water vapor consumption collectively 
+supply the necessary moisture for hydrometeor forma-
+tion. In the early development stage, supercooled water 
+is abundant and forms mainly through condensation 
+below 2.5 km. In addition to riming with snow and grau-
+pel, supercooled water also facilitates ice deposition via 
+Table 1 Configuration of numerical simulation for seeding tests
+Seeding 
+tests
+Duration 
+time
+Locations Heights Rates
+ST1 7 min Trajectory from 
+113.50°E, 36.50°N to 
+113.72°E, 37.25°N
+2300 m 2.26 g 
+s–1
+ST2 9.04 g 
+s–1
+ST3 90.4 g 
+s–1
+ST4 7 min Trajectory from 
+113.50°E, 36.50°N to 
+113.72°E, 37.25°N
+2000 m 9.04 g 
+s–1 ST5 2600 m
+ST6 2900 m
+ST7 14 min Trajectory from 
+113.50°E, 36.50°N to 
+113.72°E, 37.25°N
+2300 m 9.04 g 
+s–1 ST8 21 min
+ST9 28 min
+ST10 7 min 113.70°E, 36.30°N to 
+113.92°E, 37.05°N
+2600 m 9.04 g 
+s–1
+ST11 113.8°E, 38°N to 
+114.02°E, 38.75°N
+ST12 114°E, 38°N to 
+114.22°E, 38.75°N
+Fig. 15 Spatial distribution of the precipitation enhancement (units: 
+mm) at 4.5 h after seeding, with the different seeding rates (a-c) 2.26 g 
+s–1, 9.04 g s–1, 90.4 g s–1, different seeding height (d-f) 2000 m, 2600 
+m, 2900m, different seeding duration time (g-i) 7 min, 14 min, 21 min, 
+and different seeding locations (j-l) cross “C-D”, “E-F”, “G-H”
+Page 19 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+ 
+34 Page 20 of 23
+S. Shujing et al.
+evaporation, in accordance with the Bergeron process. 
+Snow is primarily generated via deposition, automatic 
+conversion of ice, riming with supercooled water and 
+aggregation with ice.
+(2) During the mature stage, the trough propagates east-
+ward, while both the cold tongue and the southerly 
+water vapor transport persist. Precipitation spreads 
+across the majority of Hebei Province. Moisture sup-
+porting hydrometeor formation originates mainly from 
+water vapor flux convergence and local consumption. 
+The contribution of microphysical conversions to sur-
+face precipitation declines, while the ratios of hydro-
+meteor flux convergence and local consumption rise 
+concomitantly. In this stage, supercooled water con-
+tent remains negligible, and precipitation generation is 
+still dominated primarily by the snow deposition. The 
+collection rates of snow on supercooled water and ice 
+weakens, with ice auto-conversion acting as a second-
+ary mechanism for snow formation.
+(3) During the dissipation stage, the trough propagates fur-
+ther eastward. The water vapor flux is transport north-
+eastward along the terrain, and precipitation is confined 
+to the northern areas of Hebei Province. Moisture 
+required for hydrometeor formation mainly contributes 
+by the local consumption of water vapor. The macro-
+physics process of hydrometeor-precipitation conver-
+sion and the microphysical process of snow formation 
+are basically the same as the mature stage. Slight super-
+cooled water is generated via condensation below 6 km 
+and consumed through riming by snow.
+(4) Seeding tests in supercooled water locations during the 
+early development stage yields differential increases 
+in surface precipitation. The maximum enhancement 
+rate of snowfall increases with the seeding dosage and 
+duration time, whereas snowfall reduction extremes 
+intensify and precipitation-suppressed areas expand. 
+Seeding height in the supercooled water region near 
+approximately − 12 ℃ yields a better snow enhancement 
+effect, and the selection of locations has a significant 
+impact on the maximum snowfall enhancement ratio. 
+The results confirm the feasibility of utilizing super-
+cooled water for artificial precipitation enhancement 
+in the light-to-moderate snowfall process, though the 
+optimal demands more sensitive tests for determination.
+This study focuses on the winter stratiform cloud-induced 
+snowfall process in North China. Based on thorough vali-
+dation and comparison of the simulation results, the spa-
+tiotemporal evolution and conversion of atmospheric water 
+are analyzed in depth. Admittedly, the simulation exhibits 
+certain biases in reproducing local cloud and precipita-
+tion, which may impose impacts on the magnitude of local 
+physical conversion rates, it does not impair the distribution 
+pattern, evolution, and association of various physical quan-
+tities. The primary conclusions align with relevant physical 
+laws, verifying the rationality and reliability of the research 
+findings. In terms of snowfall microphysical conversion, 
+our study indicates that deposition and auto-conversion play 
+dominant roles in snow formation. Meanwhile, riming with 
+supercooled water and aggregation with ice also participate 
+in snow generation. The contributions of these four types 
+of microphysical processes to snow formation have been 
+widely mentioned in previous studies. However, the relative 
+importance of microphysical conversion processes varies 
+considerably for different snowfall events. For instance, Shi 
+et al. (2017) simulated a severe snowfall event over North 
+China and conduct seeding simulations, and highlighted the 
+crucial roles of deposition and snow-ice aggregation in the 
+later stage of snowfall. Li et al. (2020) investigated a heavy 
+snowfall event in autumn over North China, and revealed 
+the importance of deposition and riming of cloud water, with 
+their contributions reaching comparable magnitudes. Liu et 
+al. (2023a, b) also pointed out the significance of deposition 
+and cloud water riming during warm-sector heavy snowfall 
+Table 2 Maximum precipitation enhancement (%) based on different seeding tests
+Time after seeding
+Seeding set up
+0.5 h 1.5 h 2.5 h 3.5 h 4.5 h 5.5 h 6.5 h 7.5 h
+ST1 (2.26 g s –1 ) 32.9 12.1 8.7 7.5 7.0 6.6 8.4 15.0
+ST2 (9.04 g s –1 ) 32.5 11.0 7.4 6.4 8.9 8.8 11.4 19.5
+ST3 (90.4 g s –1 ) 33.2 12.4 8.5 11.1 15.1 12.5 17.8 26.2
+ST4 (2000 m) 34.1 12.1 8.2 7.8 7.5 7.2 10.1 18.3
+ST5 (2600 m) 27.4 10.6 7.4 6.3 16.7 10.8 18.7 24.6
+ST6 (2900 m) 16.9 10.3 7.5 6.5 18.7 11.7 21.8 32.0
+ST7 (14 min) 26.1 14.0 9.1 7.9 9.1 10.0 12.8 21.2
+ST8 (21 min) 23.2 13.8 8.9 9.2 9.2 10.4 13.4 24.5
+ST9 (28 min) 19.8 17.2 10.1 11.3 10.7 10.4 13.3 25.1
+ST10 (Trajectory C-D) 64.6 69.4 27.9 21.7 19.8 19.5 20.4 25.8
+ST11 (Trajectory E-F) 0.3 1.7 8.4 14.0 15.1 17.3 17.5 17.8
+ST12 (Trajectory G-H) 0.4 1.8 6.5 13.4 16.2 16.6 16.5 22.2
+Page 21 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+events in North China. By contrast, snow-ice aggregation 
+is relatively weak in our study, and riming of supercooled 
+water only exerts a moderate effect in the early stage. Both 
+processes are much less intense than those in severe snowfall 
+events. This may be attributed to the fewer large snow par-
+ticles associated with weak to moderate snowfall processes.
+Different from the most previous studies that have pri-
+marily focused on heavy snowfall events, this study redirects 
+its attention to light-to-moderate snowfall processes, with 
+particular emphasis placed on the evolutionary and transfor-
+mation characteristics of supercooled water and snow dur-
+ing snowfall. It quantifies the contribution of supercooled 
+water to the formation of initial ice-phase hydrometeors 
+both via the Bergeron process and riming process, empha-
+sizes the dominant roles of deposition and auto-conversion 
+processes throughout the entire snowfall event, and specifi-
+cally investigates the snowfall enhancement effects of cold 
+cloud seeding with different seeding rate, height, duration, 
+and locations in supercooled water-rich regions during the 
+early stage of snowfall, thereby establishing a research 
+chain encompassing supercooled water and snow character-
+istics, mechanisms, and artificial seeding effects. Further-
+more, based on the evolutionary characteristics of snowfall 
+at different stages, this study integrates synoptic analysis, 
+mesoscale quantitative atmospheric-water conversion, and 
+microphysical processes to quantitatively assess the impacts 
+of multi-scale interactions on snowfall evolution, and con-
+structs a phased snowfall conceptual model for North China.
+Winter and spring are critical seasons for artificial precip-
+itation enhancement in the arid areas of North China, where 
+stratiform clouds constitute the core operation targets. 
+By comprehensive analyses of the synoptic background 
+and the macro and microphysical mechanisms govern-
+ing atmospheric water conversion, a multi-scale interac-
+tion conceptual model is developed, deepening the current 
+understanding of snowfall evolution. The seeding simula-
+tion results also provide valuable references for snowfall 
+enhancement, whereas the optimal seeding dosage needs to 
+be further determined via additional sensitivity tests tailored 
+to practical operational requirements.
+Fig. 16 Conceptual model of synoptic background and atmospheric 
+water conversion during the (a) development, (b) mature, and (c) dis-
+sipation stages in the snowfall process on 09 Feb. 2023. Blue vectors, 
+blue curves, and golden dotted lines represent water vapor flux, iso-
+therm, and geopotential height contour, separately. Brown arcs denote 
+the locations of low-pressure troughs. Anticlockwise rings, red circu-
+lars, and blue circulars indicate the convergence zone, low-pressure 
+center, and high-pressure center, respectively
+ 
+34 Page 22 of 23
+S. Shujing et al.
+Acknowledgements This research was supported in part by the 
+National Natural Science Foundation of China (Grant No. U2342222), 
+the Innovation and Development Special Project of China Meteoro-
+logical Administration (Grant No. CXFZ2023J038), and the Inno-
+vation Team of CMA Weather Modification Centre (Grant No. 
+WMC2023IT01).
+Data Availability Data generated for the figures of numerical simu-
+lation are available from https:/ /doi.or g/10.52 81/ze nodo.20134319. 
+Observation data generated&analyzed in this study are not publicly 
+available due to institutional data confidentiality policies. ERA5 hourly 
+data are available from https:/ /cds.cl imate.c opern icus.eu/datasets.
+Declarations
+Conflict of interest The authors declare that they have no conflict of 
+interest.
+References
+Battaglia, A., Delanoè, J.: Synergies and complementarities CloudSat-
+CALIPSO snow observations. J. Geophys. Res. 118(2), 721–731 
+(2013)
+Borys, R., Lowenthal, D., Mitchell, D.: The relationships among cloud 
+microphysics, chemistry, and precipitation rate in cold mountain 
+clouds. Atmos. Environ. 34, 2593–2602 (2000)
+Borys, R., Cohn, S., Brown, W.: Mountaintop and radar measurements 
+of anthropogenic aerosol effects on snow growth and snowfall 
+rate. Geophys. Res. Lett. 30, 1538 (2003). h t t p s : / / d o i . o r g / 1 0 . 1 0 2 
+9 / 2 0 0 2 G L 0 1 6 8 5 5 
+Chen, D.H., Hu, Z.J., Xu, D.H.: Research on the numerical model 
+system of CAMS, p. 190. China Meteorological Press, Beijing 
+(2004)
+Chen, H., Yu, R., Shen, Y.: A new method to compare hourly rainfall 
+between station observations and satellite products over Central–
+Eastern China. J. Meteorol. Res. 30(5), 737–757 (2016)
+Chen, Y.C., Jin, Y.L., Ding, D.P.: Preliminary analysis on the applica-
+tion of millimeter wave cloud radar on snow observation. Chin. J. 
+Atmospheric Sci. 42(1), 134–149 (2018)
+Deshler, T., Reynolds, D.W., Huggins, A.W.: Physical response of win-
+ter orographic clouds over the sierra Nevada to airborne seeding 
+using dry ice or silver iodide. J. Appl. Meteor. 29(4), 288–300 
+(1990)
+Gao, W.H., Zhao, F.S., Hu, Z.J.: A two-moment bulk microphysics 
+coupled with a mesoscale model WRF: Model description and 
+first results. Adv. Atmos. Sci. 28(5), 1184–1200 (2011)
+Geerts, B., Miao, Q., Yang, Y., Rasmussen, R., Breed, D.: An airborne 
+profiling radar study of the impact of glaciogenic cloud seeding 
+on snowfall from winter orographic clouds. J. Atmos. Sci. 67, 
+3286–3302 (2010). https:/ /doi.or g/10.11 75/20 10JAS3496.1
+Gehring, J., Oertel, A., Vignon, É., et al.: Microphysics and dynamics 
+of snowfall associated with a warm conveyor belt over Korea. 
+Atmos. Chem. Phys. 20(12), 7373–7392 (2020)
+Hu, Z.J., Yan, C.F.: Numerical simulation of microphysical processes 
+in stratiform clouds (I) microphysical model. J. Acad. Meteoro-
+logical Sci. China. 1(1), 37–52 (1986)
+Huang, Y., Guo, X.L., Bi, K.: Vertical observation and numerical simu-
+lation of the clouds physical characteristics of snow-producing 
+over Yanqing Mountain Area in Beijing. Chin. J. Atmospheric 
+Sci. 44(2), 356–370 (2020)
+Iacono, M.J., Delamere, J.S., Mlawer, E.J., Shephard, M.W., Clough, 
+S.A., Collins, W.D.: Radiative forcing by long–lived greenhouse 
+gases: Calculations with the AER radiative transfer models. J. 
+Geophys. Res. 113, D13103 (2008). h t t p s : / / d o i . o r g / 1 0 . 1 0 2 9 / 2 0 0 
+8 J D 0 0 9 9 4 4 
+Jia, X.C., Ma, X.C., Bi, K., Chen, Y.C., Tian, P., Gao, Y., Liu, X.E., He, 
+H.: Distributions of particle size and fall velocities of winter pre-
+cipitation in Beijing. Acta Meteorologica Sinica. 76(1), 148–159 
+(2018)
+Jing, X.Q., Geerts, B., Friedrich, K.: Dual-polarization radar data anal-
+ysis of the impact of ground-based glaciogenic seeding on winter 
+orographic clouds. Part I: Mostly stratiform clouds. Journal of 
+Applied Meteorology and Climatology 54(9), 1944–1969 (2015)
+Kain, J.S.: The Kain–Fritsch convective parameterization: An update. 
+Journal of Applied Meteorology 43, 170–181 (2004)
+Li, J., Zhao, S.X., Sun, J.H.: Analysis of a record heavy snowfall event 
+in North China. Clim. Environ. Res. 22(6), 683–698 (2017)
+Li, Y.F., Xiao, H., Yang, H.L., et al.: Numerical simulation of a bei-
+jing winter snowstorm and its cloud microphysical processes. J. 
+Chengdu Univ. Inform. Technol. 35(1), 55–68 (2020)
+Lin, W.S., Sui, C.H., Bueh, C., Wang, A., Fan, S., Wu, C., Fong, S., Li, 
+J., Meng, J.: Numerical comparison study of cloud microphysical 
+parameterization schemes for a moderate snowfall event in north 
+China. Meteorol. Atmos. Phys. 95(3–4), 195–204 (2007)
+Liu, W.G., Tao, Y., Dang, J.: Seeding modeling study of two precipita-
+tion processes over northern China in the spring of 2014. Chin. J. 
+Atmospheric Sci. 40(4), 669–688 (2016)
+Liu, W.G., Tao, Y., Zhou, Y., Dang, Q., Tan, J., Gao, C.: Simulation 
+of stratiform cloud seeding, its rainfall enhancement effect and 
+mechanism study based on a real trajectory of aircraft. Acta Mete-
+orologica Sinica. 79(2), 340–358 (2021)
+Liu, W.G., Shi, Y.Q., Dang, J.: Numerical simulation of a convective 
+cloud rainfall reduction based on the realistic seeding trajectories 
+of rocket and artillery. Chin. J. Atmospheric Sci. 47(2), 430–452 
+(2023b)
+Liu, X.E., He, H., Chen, Y.C., et al.: Numerical simulation about the 
+microphysical mechanism and cloud seeding impacts on snow-
+fall in mountain area in Beijing. Meteor. Non. 49(4), 439–453 
+(2023a)
+Loffler-Mang, M., Joss, J.: An optical disdrometer for measuring size 
+and velocity of hydrometeors. Journal of Atmospheric and Oce-
+anic Technology 17, 130–139 (2000)
+Ludlam, F.H.: Artificial snowfall from mountain clouds. Tellus 7(3), 
+277–290 (1955)
+Nakanishi, M., Niino, H.: An improved mellor–yamada level 3 model: 
+its numerical stability and application to a regional prediction of 
+advecting fog. Bound. Layer. Meteor. 119, 397–407 (2006)
+Niu, G.Y., Yang, Z.L., Mitchell, K.E., Chen, F., Ek, M.B., Barlage, 
+M., Kumar, A., Manning, K., Niyogi, D., Rosero, E., Tewari, M., 
+Xia, Y.L.: The community Noah land surface model with multi-
+parameterization options (Noah–MP): 1. Model description and 
+evaluation with local–scale measurements. J. Geophys. Res. 116, 
+D12109 (2011). https:/ /doi.or g/10.10 29/20 10JD015139
+Rasmussen, R., Baker, B., Kochendorfer, J., Meyers, T., Landolt, S., 
+Fischer, A.P., Black, J., Th´eriault, J.M., Kucera, P., Gochis, D., 
+Smith, C., Nitu, R., Hall, M., Ikeda, K., Gutmann, E.: How well 
+are we measuring snow: the NOAA/FAA/NCAR winter precipi-
+tation test bed. Bull. Am. Meteorol. Soc. 93, 811–829 (2012)
+Schneebeli, M., Dawes, N., Lehning, M.: High-resolution vertical pro-
+files of X-band polarimetric radar observations during snowfall in 
+the Swiss Alps. J. Appl. Meteor. Climatol. 52(2), 378–394 (2013)
+Shen, Y., Zhao, P., et al.: A high spatiotemporal gauge-satellite merged 
+precipitation analysis over China. J. Geophys. Res. 119(6), 3063–
+3075 (2014)
+Shen, S.J., Xiao, H., Yang, H.L., Fu, D.H., Shu, W.X.: Variations of water 
+vapor transport and water vapor-hydrometeor-precipitation conver-
+sions during a heavy rainfall event in the Three-River-Headwater 
+region of the Tibetan Plateau. Atmospheric Research 64, 105874 
+(2021). h t t p s : / / d o i . o r g / 1 0 . 1 0 1 6 / j . a t m o s r e s . 2 0 2 1 . 1 0 5 8 7 4 
+Page 23 of 23 34
+Study on the Mechanism of Atmospheric Water Conversion During a Snowfall Process in Winter in North China
+Shi, Y., Lou, X.F., Shan, Y.P.: Numerical simulation of rain enhance-
+ment seeding of a snowfall case in Beijing Area. Plateau Meteo-
+rol. 36(5), 1276–1289 (2017)
+Sun, S., Shi, C.X., Pan, Y.: The improved effects evaluation of Three-
+Source merged of precipitation products in China. J. China 
+Hydrology. 40(6), 10–15 (2020)
+Sun, J.X., Tao, Y., Liu, W.G., et al.: Vertical observation and numeri-
+cal simulation of the cloud physical characteristics of a warm 
+conveyor belt in a winter mesoscale snowstorm. Chin. J. Atmo-
+spheric Sci. (in Chinese). 50(2), 585–602 (2026)
+Huang, Y.J., Cui, X.P., Li, X.F.: A three-dimensional WRF-based pre-
+cipitation equation and its application in the analysis of roles of 
+surface evaporation in a torrential rainfall event. Atmos. Res. 
+1695464 (2016). h t t p s : / / d o i . o r g / 1 0 . 1 0 1 6 / j . a t m m o s r e s . 2 0 1 5 . 0 9 . 
+0 2 6 
+Wang, J.Z., Ding, Y.H.: Research of moist symmetric instability in a 
+strong snowfall in north China. Acta Meteorologica Sinica. 53(4), 
+451–460 (1995)
+Wang, X.Q., Dong, X., Yan, B.: A comprehensive observational study 
+of micro-physical evolution characteristics of a snowfall cloud 
+system under winter cold front in Hebei Province[J]. Meteoro-
+logical Sci. Technol. 51(2), 233–244 (2023)
+Wei, L., Shi, Y.Q., Liu, W.G., et al.: Snow-enhancement conditions and 
+seeding simulation of stratiform clouds in the Bayanbulak test 
+area in China. J. Meteor. Res. 38(6), 1078–1092 (2024). h t t p s : / / d 
+o i . o r g / 1 0 . 1 0 0 7 / s 1 3 3 5 1 - 0 2 4 - 4 0 0 3 - 3 
+Xiao, H., Yin, Y., Jin, L., Chen, Q., Chen, J.: Simulation of the effects 
+of aerosol on mixed-phase orographic clouds using the WRF 
+model with a detailed bin microphysics scheme. J. Geophys. 
+Res. Atmos. 120, 8345–8358 (2015). https:/ /doi.or g/10.10 02/20 
+14JD022988
+Yan, F., Yang, J.F., Dong, X.B., et al.: Airborne observations of the 
+cloud vertical microphysical characteristics of warm conveyor 
+belt within a winter mesoscale snowstorm. Chin. J. Atmospheric 
+Sci. (in Chinese). 47(5), 1451–1465 (2023)
+Yang, J.F., Yan, F., Lei, H.C., et al.: Aircraft observation and simula-
+tion of the supercooled liquid water layer in a warm conveyor belt 
+over north China. Adv. Atmos. Sci. 41(3), 529–544 (2024)
+You, L.G., Wang, S.R., Wang, D.F.: The microphysical structure of 
+snow cloud and the growth process of snow in winter in Xinjiang. 
+Acta Meteorologica Sinica. 47(1), 73–81 (1989)
+Zhao, J.J., Cai, M., Zhou, Y.Q., et al.: “Seesaw Effect” of polar vortex 
+and Western Pacific Subtropical High on cloud water resources 
+over North China. Journal of Meteorological Research 40(4), 
+1270–1285 (2026)
+Zhou, K.: Research on the evolution, assessment and driving forces of 
+drought in North China. Xi’an Univ. Technol. (2025). h t t p s : / / d o i . 
+o r g / 1 0 . 2 7 3 9 8 / d . c n k i . g x a l u . 2 0 2 5 . 0 0 0 2 2 6 
+Publisher’s Note Springer Nature remains neutral with regard to juris-
+dictional claims in published maps and institutional affiliations.
+Springer Nature or its licensor (e.g. a society or other partner) holds 
+exclusive rights to this article under a publishing agreement with the 
+author(s) or other rightsholder(s); author self-archiving of the accepted 
+manuscript version of this article is solely governed by the terms of 
+such publishing agreement and applicable law.
