@@ -116,24 +116,24 @@ worldwide urban populations increase1. Urban flooding and runoff have become pro
 nent issues for many cities and regions, arising from a combination of urban growth,32
 development in floodplains, altered precipitation patterns, and increases in impervi-33
 ous surfaces2. In addition, cities face urban heat island effects and more temperature34
-extremes3, 4, 5, 6. Urban infrastructures in particular are at risk from hydroclimatic35
+extremes3,4,5,6. Urban infrastructures in particular are at risk from hydroclimatic35
 extremes associated with climate change if they are stressed by age and demand, or36
 are located near coastlines, storm tracks, rivers, and arid areas of vegetation7. Coupled37
 together, these factors stress the urban landscape and create livability challenges.38
 Climate models consistently project that frequency, duration, and severity of39
-hydroclimatic extremes will increase over this century under climate change8, 9. There40
+hydroclimatic extremes will increase over this century under climate change8,9. There40
 is thus a pressing need to advance understanding of how climate adaptation strate-41
 gies can mitigate the negative impacts from climate change coupled with urban42
-development4, 10. Many modeling studies use mesoscale weather forecasting models,43
+development4,10. Many modeling studies use mesoscale weather forecasting models,43
 such as the Weather Research Forecasting Model (WRF)11, to investigate adaptation44
 strategies such as green roofs, cool roofs, and urban reforestation for heat adapta-45
-tion12, 13, 14, 15, 16, often with a focus on cooling benefits. However, mesocale modeling46
+tion12,13,14,15,16, often with a focus on cooling benefits. However, mesocale modeling46
 has a high computational demand, with most studies focusing on events in single47
 cities12. Utilizing global climate models (GCMs) to model urban adaptation strategies48
 at a subgrid level reduces computational costs and promotes study of multiple urban49
-areas on a global scale3, 17. Prior studies have used GCMs like the Community Earth50
+areas on a global scale3,17. Prior studies have used GCMs like the Community Earth50
 System Model (CESM) to study the impacts of urban adaptation strategies such as51
-green roofs, white roofs, reflective pavement, and street vegetation3, 18, 19, 20. However,52
+green roofs, white roofs, reflective pavement, and street vegetation3,18,19,20. However,52
 the hydroclimatic effects of in-ground vegetated green stormwater infrastructure have53
 rarely been assessed across scales, primarily due to a lack of representation of the54
 complex hydrologic processes associated with those systems.55
@@ -203,21 +203,21 @@ Accepted Manuscript
 Green stormwater infrastructure (GSI) has been commonly proposed as one56
 promising tactic to combat some of the effects of urbanization and climate change,57
 such as greater urban flooding and decreased water quality, and increase resilience and58
-livability21, 22. GSI is unique in that it has potential to provide both hydrologic and59
-thermodynamic benefits23, 24, 3. In-ground vegetated GSI systems provide benefits due60
+livability21,22. GSI is unique in that it has potential to provide both hydrologic and59
+thermodynamic benefits23,24,3. In-ground vegetated GSI systems provide benefits due60
 to their mimicry of and connection to the natural hydrologic cycle24, including vegeta-61
 tion and hydrologic complexity, though these systems are not often well modeled across62
 different locations. Ground-based GSI can capture rain where it falls, decreasing the63
 amount of surface runoff, helping alleviate urban flooding issues, treating stormwater,64
-and providing cooling through evapotranspiration, among other functions23, 24, 3. How-65
+and providing cooling through evapotranspiration, among other functions23,24,3. How-65
 ever, different types of GSI are not always suitable solutions due to prevailing weather66
 patterns, soil type, and other factors25. Additionally, while GSI is a promising tactic, it67
-also has environmental justice ramifications depending on how it is implemented26, 27.68
+also has environmental justice ramifications depending on how it is implemented26,27.68
 Typical studies determining GSI effectiveness and suitability are location-specific69
-or completed on a small scale21, 28. For this work, we consider local scale to refer to70
+or completed on a small scale21,28. For this work, we consider local scale to refer to70
 parcels to city scale, and regional scale to refer to scales larger than a single city.71
 Local work is extensive and focuses on runoff reduction, evapotranspiration, infiltra-72
-tion, and by nature is context specific29, 30, 21. While upscaling work can be done to73
+tion, and by nature is context specific29,30,21. While upscaling work can be done to73
 go from site-specific to city-level, it typically requires intimate knowledge of the sewer74
 systems and other hydraulic infrastructure in place29. As such, local scale studies are75
 better suited to evaluating site-specific performance than to generating broadly trans-76
@@ -299,10 +299,10 @@ overflow requirements, and vegetation selection. Therefore, regional-scale asses
 narrow the design space, guide targeted data collection and modeling, and support89
 more efficient allocation of planning resources before site-specific analyses are under-90
 taken.There is thus a need for research completed at broader scales to understand91
-regional impacts of widespread urban GSI implementation21, 25.92
+regional impacts of widespread urban GSI implementation21,25.92
 Additionally, despite its climate change adaptation potential, there remain bar-93
 riers to widespread GSI implementation on political, economic, and technological94
-levels31, 32, 24. Cities are generally concerned with the upfront and lifetime costs of GSI95
+levels31,32,24. Cities are generally concerned with the upfront and lifetime costs of GSI95
 systems, as well as risk, and are apprehensive about conflicting with existing laws or96
 city codes by installing GSI. From a technological standpoint, there is fear about the97
 presumed lack of data on suitability of GSI systems across different environmental98
@@ -311,7 +311,7 @@ ing of potential regional climate effects, but also provides consistent results 
 comparison across studies and can promote city-to-city learning and knowledge trans-101
 fers. Furthermore, modeling these systems is a useful approach to provide context on102
 functional suitability for a given area or municipality, especially since GSI systems103
-can be be costly and difficult to maintain32, 33, making their justification to involved104
+can be be costly and difficult to maintain32,33, making their justification to involved104
 parties sometimes difficult.105
 Here, we present a novel, ground-based GSI parameterization in the form of a rain106
 garden for CESM’s Community Land Model Urban (CLMU) based on the parameters107
@@ -393,15 +393,15 @@ In this study, we utilized the Community Earth System Model (CESM)36. CESM is119
 a fully-coupled, global-scale climate model hosted by the National Center for Atmo-120
 spheric Research (NCAR) and researchers in the Earth system science community37.121
 CESM contains seven components that can communicate through a coupler: the atmo-122
-sphere, land, land ice, ocean, sea ice, river, and wave model37, 36. Currently, CESM123
+sphere, land, land ice, ocean, sea ice, river, and wave model37,36. Currently, CESM123
 is one of the few GCMs with an urban land parameterization as part of its land124
-model38, 5, providing a key motivation for its use in this study. The Community Ter-125
+model38,5, providing a key motivation for its use in this study. The Community Ter-125
 restrial Systems Model (CTSM), the land component of CESM (formerly known as126
 the Community Land Model (CLM)), focuses mainly on how terrestrial ecosystems127
 and their various chemical, biological, and physical processes can affect and be affected128
 by climate. Grid cells in CTSM are made up of five land units: vegetated, glacier,129
 crop, lake, and urban. CTSM has been evaluated widely against both in situ and130
-remote sensing observations around the globe39, 40, 41, 42. The urban parameterization131
+remote sensing observations around the globe39,40,41,42. The urban parameterization131
 scheme embedded within CTSM (CLMU), simulates “local urban climate as an oper-132
 ational component of a global climate model”43. CLMU models the energy, radiation,133
 5
@@ -483,7 +483,7 @@ comprised of wall (sunlit and shaded), canyon floor (pervious and impervious), a
 roof facets17. A schematic representation of CLMU and its role within the broader147
 gridcell is displayed in Figure 1. Importantly, Figure 1 illustrates that CLMU only148
 makes up only a portion of the overall gridcell. Adequate biophysical and hydrolog-149
-ical processes are captured over these facets17, 43. For example, the pervious floor of150
+ical processes are captured over these facets17,43. For example, the pervious floor of150
 the canyon represents surfaces able to infiltrate water. Liquid water can pond on roofs151
 and canyon floors, supporting evaporation. Water in excess of the maximum ponding152
 depth or snowmelt water on both roofs and floors runs off. Pervious canyon floor evap-153
@@ -493,7 +493,7 @@ from each soil layer. A surface input dataset stipulating the radiative, thermal
 phological, and hydrological characteristics of these facets for each grid cell in CTSM is157
 determined by satellite-derived data45. For the purposes of our simulations, values for158
 12 relevant urban surface property parameters from Cheng et al.’s 1-kilometer urban159
-surface dataset U-Surf 46 were implemented instead of the pre-existing surface dataset160
+surface dataset U-Surf46 were implemented instead of the pre-existing surface dataset160
 6
 Page 6 of 58AUTHOR SUBMITTED MANUSCRIPT - ERCL-101128.R2
 1
@@ -674,7 +674,7 @@ the U-Surf dataset46.
 porosity, hydraulic conductivity, seepage rate, and void ratio34. In examining how the187
 surface and soil hydrology functioned in CLMU, specifically that of the pervious road,188
 we determined many relevant soil column calculations are related to porosity and con-189
-ductivity values17, 44. However, the soil properties in CLMU are based on the more190
+ductivity values17,44. However, the soil properties in CLMU are based on the more190
 simplistic soil data, only utilizing the percent sand and percent clay within the soil17.191
 CLMU’s pervious road can function with a large number of soil layers in the hydrologic192
 column, but does not allow for explicit vegetation in the urban scheme at this time17.193
@@ -753,19 +753,19 @@ urban landunit was altered to represent an optimistic scenario of widespread gro
 based GSI implementation. This strategy of 100% conversion is commonly used in203
 other climate adaptation modeling studies analyzing the suitability of green roofs,204
 cool roofs, and street trees to bracket the upper bound of the potential effects of205
-adaptation20, 3, 10, 47. However, this work should not be viewed as a forecasting study,206
+adaptation20,3,10,47. However, this work should not be viewed as a forecasting study,206
 but instead more of an idealized, upper-bound sensitivity test and mechanistic study.207
 We recognize this scenario is not practical, but can still provide contextual information208
 on rain garden suitability across CONUS. For the urban soil columns, we implemented209
 the porosity and saturated hydraulic conductivity values from the local-scale rain210
 garden model34 for the top seven layers of the soil column, corresponding to a depth211
 of around 0.68 meters (approximately 27 inches), as a reasonable depth of engineered212
-soil in a rain garden35, 48, 49, 50. While these properties are derived from a single rain213
+soil in a rain garden35,48,49,50. While these properties are derived from a single rain213
 garden in Wisconsin, the soil in rain gardens is typically an engineered soil that can be214
 designed to have ideal infiltration properties, such as those present in the rain garden215
 in Wisconsin. Additionally, because the soil properties are based on percentages of216
 sand and clay, we implemented 60% sand and 10% clay based on EPA and other217
-common municipal guidelines for rain garden soil mixtures35, 48, 51, 52, 49, 50. However,218
+common municipal guidelines for rain garden soil mixtures35,48,51,52,49,50. However,218
 if the percent sand in one of the top seven layers of the urban soil column was already219
 above 60%, we kept the remaining value in place, and if the percent clay was below220
 10%, we retained that value as well. The percent sand and percent clay in the remaining221
@@ -956,7 +956,7 @@ Information Figures S4 and S5.246
 Validation of Rain Garden Hydrology247
 The CLMU itself has been evaluated extensively against remote sensing and in248
 situ observations on urban temperature and surface energy balance across the249
-globe28, 39, 40, 41, 54, 55, 56, 57, 58, 59. Previous work has validated CESM’s capability to250
+globe28,39,40,41,54,55,56,57,58,59. Previous work has validated CESM’s capability to250
 robustly represent the hydrologic cycle and specifically total runoff by gridcell42.251
 Because urban hydrologic data are scarce, urban runoff has not been directly validated.252
 However, since the water balance and cycling are closely tracked in each landunit in253
@@ -1030,7 +1030,7 @@ Page 11 of 58 AUTHOR SUBMITTED MANUSCRIPT - ERCL-101128.R2
 60
 Accepted Manuscript
 States, which aligns with our region of study. Runoff reduction in rain gardens can260
-vary widely; e.g., 12–89%60, 61, 62. Given this variability, we focused on the water mass261
+vary widely; e.g., 12–89%60,61,62. Given this variability, we focused on the water mass261
 balance and hydrologic mechanisms within the pervious road through our rain garden262
 parameterization:263
 ∆S = inflow − outflow (1)
@@ -1048,7 +1048,7 @@ day results for validation with observations. It ran at the same spatial resolut
 km) as our other simulations, and we analyzed daily average values to be consistent275
 with literature.276
 We validated the rain garden parameterization with 14 case stud-277
-ies64, 62, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76 using reported infiltration and278
+ies64,62,65,66,67,68,69,70,71,72,73,74,75,76 using reported infiltration and278
 evapotranspiration values as a percentage of incoming water. The reported rain gar-279
 den percentages used for comparison to CLMU come from a variety of observational280
 and modeling methods, are often reported in different units (e.g., mm/d, L, and281
@@ -1224,7 +1224,7 @@ ies included in Supplemental Information Figure S11 reported total inflow as wel
 precipitation alone; we report both for the sake of stronger comparison.315
 Almost half of the studies referenced in Supplemental Information Figure S11 come316
 from Villanova, PA, USA, specifically Villanova University, and its instrumented cam-317
-pus rain gardens77, 78. GSI functionaity is an area of active research at an instrumented318
+pus rain gardens77,78. GSI functionaity is an area of active research at an instrumented318
 scale, with Villanova researchers completing a multitude of studies on these systems,319
 hence the oversampling represented in our table. Additionally, since GSI systems tend320
 to be designed primarily for their infiltration capabilities and flood reduction poten-321
@@ -1309,7 +1309,7 @@ as part of their inflow term. Studies that only used precipitation as their infl
 a rain garden tended to have stronger agreement with our CLMU calculations. Only337
 using precipitation as an input is closer to our calculations. (2) Evapotranspiration338
 calculations: there are a variety of methods to calculate and observe evapotranspira-339
-tion, such as the Penman-Monteith (P-M) equation or the Hargreaves equation73, 76,340
+tion, such as the Penman-Monteith (P-M) equation or the Hargreaves equation73,76,340
 some of which are used in the selected case studies. CESM, and thus CLMU, param-341
 eterizes evapotranspiration utilizing the bulk transfer scheme and Monin-Obukhov342
 Similarity Theory (MOST)44. While the underlying physics between the P-M equation343
@@ -1583,16 +1583,16 @@ Runoff Reduction from Widespread Rain Gardens411
 The rain garden and control simulation results were compared using urban runoff412
 (runoff generated only over the urban landunit) to evaluate suitability, since a key413
 function of rain gardens is to increase infiltration and capture runoff from impervious414
-areas35, 76. Additionally, runoff represents a key hydrologic variable associated with415
+areas35,76. Additionally, runoff represents a key hydrologic variable associated with415
 human impacts42. For the purposes of this study, we focused on three runoff variables:416
-urban total runoff, Qt, urban surface runoff, Qsrf , and urban subsurface runoff, Qsub.417
+urban total runoff, Qt, urban surface runoff, Qsrf, and urban subsurface runoff, Qsub.417
 Qsrf represents the overland flow from saturation and infiltration excess mechanisms418
 over the urban landunit, and Qsub represents drainage due to saturated soil moisture419
-conditions existing in the urban soil column17, 44. Qt represents the sum of Qsrf and420
+conditions existing in the urban soil column17,44. Qt represents the sum of Qsrf and420
 Qsub83.421
 In Figure 4, the average monthly difference, calculated over the 10-year period,422
 between the control simulation and rain garden simulations’ respective runoff values423
-are shown for Qsrf , Qsub, and Qt, respectively. When utilized, the subscript “c” refers424
+are shown for Qsrf, Qsub, and Qt, respectively. When utilized, the subscript “c” refers424
 to the control simulation, and “rg” refers to the rain garden simulation. Only gridcells425
 with an urban landunit present are shown.426
 18
@@ -1762,7 +1762,7 @@ Runoff Reduction = (Vin − Vout)/(Vin) (4)
 where Vin represents volume of inflow and Vout represents volume of outflow, adapted463
 from Guo and Gao84. In our case, inflow simplifies to only precipitation, and outflow464
 simplifies to the total urban runoff. We then calculate total urban runoff reduction for465
-the rain garden simulation (RRrg ) and for the control simulation (RRc), and subtract466
+the rain garden simulation (RRrg) and for the control simulation (RRc), and subtract466
 them from one another, shown in Equation 5. Using this methodology, we find a mean467
 increase in total urban runoff reduction of 0.8% ± 1.3%, with a minimum value of468
 −6.3% (6.3% runoff increase) and maximum value of 10% increase in runoff reduction469
@@ -1845,10 +1845,10 @@ t-tests confirms that cities in the “cold” subgroup, most of which are locat
 Midwest and Northeast, show statistically significantly more runoff reduction than the483
 temperate and arid groups (p < 0.05 for both).484
 Previous studies have demonstrated that arid regions are more water-limited,485
-meaning that water availability is the main limiting factor in ecological processes85, 86,486
+meaning that water availability is the main limiting factor in ecological processes85,86,486
 which explains why there is little runoff reduction in arid areas. Temperate and cold487
 regions tend to be more humid, and are thus often energy-limited, with available energy488
-(solar radiation) being the main constraint87, 85. We theorize that despite both tem-489
+(solar radiation) being the main constraint87,85. We theorize that despite both tem-489
 perate and cold areas being energy-limited, cold regions see more runoff reduction due490
 to their stronger seasonality. Cold regions in CONUS experience four strong seasons491
 with wide temperature ranges, moreso than temperate climates87. In these seasons,492
@@ -2034,7 +2034,7 @@ parameterization in CLMU.545
 To understand the differences in water partitioning between the two simulations,546
 we examined differences in other hydrologic variables. Figure 7(a) shows the difference547
 in urban evapotranspiration (QET ), and Figure 7(b) shows the difference in urban548
-infiltration (Qinf il). Note that the scale in Figure 7(b) is different than the other maps549
+infiltration (Qinfil). Note that the scale in Figure 7(b) is different than the other maps549
 in this section and represents a smaller range of values. The mean evapotranspiration550
 difference was 0.9 mm/month, illustrating an average increase in evapotranspiration,551
 with a standard deviation of ± 1.2 mm/month and minimum and maximum values552
@@ -2116,7 +2116,7 @@ Additionally, the areas in the Pacific Northwest with decreased evapotranspirati
 align closely with areas with more runoff in Figure 4(c). These results are consistent565
 with monitored experimental rain gardens that show runoff reduction can vary between566
 infiltration, evapotranspiration, and a combination of these mechanisms, depending567
-on weather and infrastructure design75, 71, 76. However, Figure 7(b) (and supplemen-568
+on weather and infrastructure design75,71,76. However, Figure 7(b) (and supplemen-568
 tary Figures S2 and S3) illustrates that there is still some increased infiltration into569
 the soil, also shown in blue, representing a positive difference. These areas of increased570
 infiltration align with the areas of decreased surface runoff shown in Figure 4(a),571
@@ -2285,7 +2285,7 @@ For many municipalities and urban areas, GSI has been proposed as a promising cl
 mate adaptation strategy due to potential flood mitigation benefits. From a hydrologic608
 perspective, GSI implementation can reduce surface water runoff, due largely to infil-609
 tration and evapotranspiration, and potentially alleviate urban flooding, if extensively610
-implemented89, 90. Vegetated GSI also can provide cooler “microclimate” areas due611
+implemented89,90. Vegetated GSI also can provide cooler “microclimate” areas due611
 to evapotranspiration, affecting urban meteorology91. An increase in vegetative cover612
 offers more possibilities for carbon sequestration, helps improve air quality, and also613
 provides a habitat for biodiversity92. Because GSI offers a variety of benefits across614
@@ -2302,7 +2302,7 @@ A significant portion of the runoff reduction delivered by our parameterization6
 was due to enhanced urban evapotranspiration rather than just increased infiltra-625
 tion. While most GSI is designed to reduce and capture runoff through infiltration,626
 experimental studies have also demonstrated the importance of evapotranspiration in627
-GSI water balances75, 76. This combination of infiltration and evapotranspiration pro-628
+GSI water balances75,76. This combination of infiltration and evapotranspiration pro-628
 vides credence to our parameterization’s implicit vegetation representation and ability629
 to mimic vegetative processes. Our results show that in a region without increased630
 evapotranspiration (namely urban areas in Washington and Oregon) there was more631
@@ -2463,7 +2463,7 @@ Accepted Manuscript
 While we observed differences between the rain garden and control simulations in660
 many urban areas, indicating the rain garden parameterization was functional, this661
 change was smaller than expected. The local-scale reference rain garden was designed662
-to infiltrate at least 1 in (25.4 mm) of runoff 34, which was not observed in the results663
+to infiltrate at least 1 in (25.4 mm) of runoff34, which was not observed in the results663
 on a daily or monthly scale. Average runoff reduced for four of the cities across the664
 10-year period, with each city representing a U.S. geographic region, was less than665
 20 mm of urban runoff in any month over the 10-year period, indicating that the666
@@ -2642,7 +2642,7 @@ Accepted Manuscript
 lag time is present in the vegetated landunits. CLMU and CESM are able to represent713
 total runoff and the hydrologic cycle robustly42, but impervious surfaces in CLMU714
 have no infiltration, only allow for ponding up to 1 millimeter, and send all surface715
-water to runoff 17. Since the urban component is made of impervious and pervious716
+water to runoff17. Since the urban component is made of impervious and pervious716
 surfaces, it is not surprising to see little to no lag time with this representation. What717
 little lag time that potentially exists in the pervious road is likely overshadowed by718
 the lack of lag from the impervious road and roof, since the surface runoff generated719
@@ -2736,11 +2736,11 @@ Most of the pervious road soil hydrology is based on empirical equations from a7
 1980s study with three main properties: percent sand, percent clay, and percent organic744
 matter present in a given layer44. These equations are further simplified for the urban745
 landunit as CLMU assumes that urban soils have no organic matter present17, which746
-is not representative of recent studies on urban soil96, 97. This way of representing soil747
+is not representative of recent studies on urban soil96,97. This way of representing soil747
 is somewhat simplistic, not accounting for complexities associated with different soil748
 types and importantly, neglecting silt present in soils. The lack of organic material749
 present in urban soils in CLMU also likely causes underestimation of infiltration and750
-soil-water retention98, 99. As a result, it is feasible that the exclusion of organic matter751
+soil-water retention98,99. As a result, it is feasible that the exclusion of organic matter751
 in soils potentially contributes to why our parameterization saw greater changes in752
 evapotranspiration compared to infiltration. Additionally, the soil hydrology in the753
 urban landunit uses the same soil properties as the natural vegetation in the gridcell754
@@ -2828,7 +2828,7 @@ also located in a continental climate. Additionally, we hypothesize that many co
 nental/cold climates saw greater runoff reduction in the winter due to snowmelt. GSI773
 hydrologic suitability in snow and cold conditions is an area of active research cur-774
 rently outside the scope of this study, but research from this area has shown that GSI775
-is still active in the winter100, 101, with one study finding that snow cover enabled soil776
+is still active in the winter100,101, with one study finding that snow cover enabled soil776
 temperatures to stay warm enough to continue infiltration101. We hypothesize that777
 underlying soil conditions also influenced our results, similar to results from Sytsma778
 et al.102 showing calibration parameter transfer uncertainty in SWMM models with779
@@ -2919,13 +2919,13 @@ work serves as a large-scale suitability assessment, identifying important proce
 factors that should receive more attention in local scale studies, but lacks the ability801
 to incorporate site-specific nuances. Other work has noted that GSI implementation802
 can have environmental justice implications, particularly since access to green space803
-is often inherently political and does have economic impacts as well26, 27. Prior work804
+is often inherently political and does have economic impacts as well26,27. Prior work804
 advises that when making decisions about GSI implementation, urban planners and805
 policymakers need to consider the impacts of not just the functionality of GSI systems,806
 but how the location of GSI will impact the community and the different populations807
-within the community26, 27. Prior work also advises that community engagement with808
+within the community26,27. Prior work also advises that community engagement with808
 GSI planning and maintenance processes is vital, especially to ensure longevity and809
-enhance resilience for the impacted communities106, 107. Thus, while our results pro-810
+enhance resilience for the impacted communities106,107. Thus, while our results pro-810
 vide insight into suitability of rain gardens across the contiguous United States, they811
 only capture one aspect of GSI implementation and must be evaluated in context.812
 Despite these limitations, our rain garden parameterization successfully bridges813
@@ -3704,7 +3704,7 @@ https://www.chicago.gov/content/dam/city/depts/water/general/Engineering/1018
 SewerConstStormReq/2024StormwaterManual.pdf.1019
 51 Hinman, C. & Extension, W. S. U. Rain Garden Handbook for Western Wash-1020
 ington. Tech. Rep., Department of Ecology, State of Washington (2013). URL1021
-https://apps.ecology.wa.gov/publications/documents/1310027.pdf .1022
+https://apps.ecology.wa.gov/publications/documents/1310027.pdf.1022
 42
 Page 42 of 58AUTHOR SUBMITTED MANUSCRIPT - ERCL-101128.R2
 1
@@ -4566,7 +4566,7 @@ Impermeable Bedrock
 Rain Garden Soil
 River
 (b)
-Fig. 3: Original hydrology for CLMU, recreated from44, 17 (a) and modified hydrology for
+Fig. 3: Original hydrology for CLMU, recreated from44,17 (a) and modified hydrology for
 CLMU, reflecting rain garden implementation (b). Snow is still present in (b) but is excluded
 from this illustration for simplicity, and since we did not alter the existing snow scheme. qdrai
 refers to subsurface runoff. Both surface and subsurface runoff are routed to the river model
@@ -5005,7 +5005,7 @@ Fig. 8: Comparison of urban runoff components generated from a Chicago spring st
 event spanning April 19-20, 2011. Hourly precipitation is shown on the top axis. Urban total
 runoff, Qt, represents the sum of urban surface runoff, Qsrf , and urban subsurface runoff,
 Qsub. Subfigure (a) shows the control simulation, (b) shows the rain garden simulation, and
-(c) shows the difference in runoff generated between the two simulations (Qrg -Qc), where
+(c) shows the difference in runoff generated between the two simulations (Qrg-Qc), where
 negative differences in runoff indicate that there was less runoff in the rain garden simulation
 compared to the control simulation.
 57
@@ -5139,7 +5139,7 @@ Fig. 9: Comparison of urban runoff components generated from a Chicago winter st
 spanning January 29-30, 2013. Urban total runoff, Qt, represents the sum of urban surface
 runoff, Qsrf , and urban subsurface runoff, Qsub. Subfigure (a) shows the control simulation,
 (b) shows the rain garden simulation, and (c) shows the difference in runoff generated between
-the two simulations (Qrg -Qc), where negative differences in runoff indicate that there was
+the two simulations (Qrg-Qc), where negative differences in runoff indicate that there was
 less runoff in the rain garden simulation compared to the control simulation.
 58
 Page 58 of 58AUTHOR SUBMITTED MANUSCRIPT - ERCL-101128.R2

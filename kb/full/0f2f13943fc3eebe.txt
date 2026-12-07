@@ -57,11 +57,11 @@ FIG. 1. The boundary time crystal as a light source.
 (a) Light emitted by a boundary time crystal (BTC) com-
 posed of N two-level systems driven with Rabi frequency ω
 is guided through a sample. A phase shift φ is encoded in
-the light, described by the unitary e−i ˆΛφ. ˆΛ is the photon
+the light, described by the unitary e−iˆΛφ. ˆΛ is the photon
 count operator. (b) Phase shifted source light is cascaded
 into a decoder BTC with additional tunable phase shift φ′.
 (c) Time-averaged intensity output by the source-decoder sys-
-tem IT as a function of ∆φ = φ − φ′ for N = 6 and ω/ωc = 4.
+tem IT as a function of ∆φ = φ−φ′ for N = 6 and ω/ωc = 4.
 (d) Phase shifted source light is superposed with the field of
 a strong local oscillator in a homodyne detection scheme us-
 ing a low reflectivity beam splitter (LRBS) with homodyne
@@ -100,8 +100,8 @@ bound on precision with which an external phase shift can
 be measured, using a dissipative many-body quantum
 system as a light source. The dynamics shall be described
 by a Lindblad master equation (ℏ = 1)
-∂tρ = −i[ ˆH, ρ] + κD[ ˆL]ρ =: L[ρ], (1)
-with the dissipator D[O]ρ = OρO† − {O†O, ρ}/2 and the
+∂tρ = −i[ ˆH, ρ] + κD[ˆL]ρ =: L[ρ], (1)
+with the dissipator D[O]ρ = OρO†−{O†O, ρ}/2 and the
 reduced system state ρ. The Hamiltonian ˆH describes
 coherent processes, e.g., coherent driving of the source
 system by the light inside a cavity [cf. Fig. 1(a)]. The
@@ -112,7 +112,7 @@ system and environment is a matrix product state (MPS)
 |ψφ⟩ [54, 55, 70]. When guided through an unknown
 sample, the light emitted by the source system acquires
 a phase shift φ [see Fig. 1(a)], which is described by the
-unitary transformation |ψφ⟩ = e−i ˆΛφ |ψ0⟩ [55]. Here the
+unitary transformation |ψφ⟩ = e−iˆΛφ |ψ0⟩ [55]. Here the
 state |ψ0⟩ is the global state in absence of a phase shift,
 and ˆΛ is the photon count operator (see Appendix A for
 details). Effectively, the unitary transformation of the
@@ -139,7 +139,7 @@ linearly with T while the system contribution does not
 [70]. Thus, in this limit the relative difference between
 the global and the environment QFI vanishes. Below,
 we also consider the FI of the homodyne or photo-
-counting records, I (u) φ (φ0, T ) with u = h, c, respectively,
+counting records, I(u) φ (φ0, T ) with u = h, c, respectively,
 which bound estimation protocols based solely on these
 monitoring records [59, 62, 76]. These FI are gener-
 ally smaller than Fφ(φ0, T ) [54, 62, 68, 76], though
@@ -147,17 +147,17 @@ continuous-monitoring protocols can be optimal and sat-
 urate the QFI [49].
 For long measurement times, one finds linear growth
 of the QFI with T , such that the QFI rate fφ :=
-limT →∞ Fφ(φ0, T )/T only depends on the system param-
+limT→∞ Fφ(φ0, T )/T only depends on the system param-
 eters and the estimated phase shift φ. This linear scaling
 arises from the finite coherence time of the system at fi-
-nite system sizes N , see also [55]. By employing the MPS
+nite system sizes N, see also [55]. By employing the MPS
 description of the global system and environment state
 we further find the long-time QFI rate (see Appendix A)
 fφ
-4κ = 2κ T ∫ T 0 dt ∫ T −t 0 dτ C(τ ) + ⟨ ˆL† ˆL⟩ss − κT ⟨ ˆL† ˆL⟩2 ss, (3)
-where C(τ ) := Tr
+4κ =2κ T ∫ T 0 dt ∫ T−t 0 dτ C(τ) + ⟨ˆL† ˆL⟩ss − κT⟨ˆL† ˆL⟩2 ss, (3)
+where C(τ) := Tr
 [
-ˆL† ˆLeLτ ( ˆLρss ˆL†) ] and ⟨O⟩ss =
+ˆL† ˆLeLτ(ˆLρss ˆL†) ] and ⟨O⟩ss =
 Tr[Oρss] with the stationary state ρss. This shows that
 the QFI rate is given by the time integrated two-time
 intensity correlation of the system output [55, 75] and
@@ -176,7 +176,7 @@ ter i, and the ladder operators are ˆS± = ˆSx ± i ˆSy. The
 BTC features a phase transition in the thermodynamic
 limit (N → ∞) from a stationary regime to a time crys-
 tal regime. The transition occurs at the critical Rabi fre-
-quency ωc = N κ/2 [16], which implies that Rabi frequen-
+quency ωc = Nκ/2 [16], which implies that Rabi frequen-
 cies have to be adjusted with system size when consider-
 ing fixed values of ω/ωc. For ω < ωc, the system displays
 a stationary regime and rapidly approaches a stationary
@@ -193,11 +193,11 @@ rate Eq. (3) in both regimes. In the stationary regime,
 a Holstein-Primakoff (HP) approach yields fφ ≈ 4ω2/κ
 (see Appendix D), which for constant ω/ωc yields a N 2
 scaling of the QFI rate. Deep in the time crystal regime
-(ω/ωc ≫ 1), we obtain C(τ ) analytically by using the
+(ω/ωc ≫ 1), we obtain C(τ) analytically by using the
 superspin method [50, 81], resulting in the long-time QFI
 rate (see Appendix B)
-fφ ≈ κN (N + 2)
-[ (N − 1)(N + 3)
+fφ ≈ κN(N + 2)
+[(N − 1)(N + 3)
 135 + 2 3 ] =: fφ,∞, (4)
 where the approximation becomes exact when ω/ωc →
 ∞. This shows that the sensitivity of the BTC light
@@ -220,7 +220,7 @@ that the driving strength ω (set by the input-light power)
 must scale with N to maintain the same operating point
 in the phase diagram. Thus in the stationary regime, the
 improvement in precision arises solely from using more
-light for larger N . In the time crystal regime, however,
+light for larger N. In the time crystal regime, however,
 the emitted light exhibits correlations, reflected in oscil-
 lating two-time intensity correlations whose strength and
 quality factor increases with system size (see Appendix
@@ -241,7 +241,7 @@ posed with the emission field of a strong local oscillator
 [see Fig. 1(d)]. This setup allows for the measurement of
 the homodyne current extracted at the indicated output
 port [11, 75]
-Jβ (t) = √κ⟨ ˆSβ (t)⟩H + dW dt , (5)
+Jβ(t) = √κ⟨ ˆSβ(t)⟩H + dW dt , (5)
 0.5 1 1.5 2 2.5
 ω/ωc
 0.01
@@ -265,8 +265,8 @@ Jβ (t) = √κ⟨ ˆSβ (t)⟩H + dW dt , (5)
 FIG. 2. Results for the average homodyne current pro-
 tocol. (a) Time rescaled long-time estimation error δφ for the
 homodyne protocol versus Rabi frequency ω, for N = 40 and
-various φ − β. Dashed lines: corresponding HP approximated
-curves. Black crosses: bound given by the FI [I (h) φ ]−1/2 av-
+various φ−β. Dashed lines: corresponding HP approximated
+curves. Black crosses: bound given by the FI [I(h) φ ]−1/2 av-
 eraged over 1000 trajectories (see Appendix G for details).
 Gray line: bound given by the QFI f −1/2 φ . (b) Derivative and
 variance of the long-time averaged homodyne current versus
@@ -282,12 +282,12 @@ ditional loss channels. We first consider the protocol
 where φ is estimated from the time average of the ho-
 modyne current, JT = (1/T )
 ∫ T
-0 Jβ (t)dt, and analyze its asymptotic estimation error for long measurement
+0 Jβ(t)dt, and analyze its asymptotic estimation error for long measurement
 times. Afterwards, we also study the FI of the full
-homodyne record, I (h) φ (φ0, T ), to determine how much
+homodyne record, I(h) φ (φ0, T ), to determine how much
 of the QFI can be in principle extracted by this kind
 of continuous measurement. The average current reads
-E[JT ] = (√κ/T ) ∫ T 0 ⟨ ˆSβ (t)⟩dt with E[•] the average over trajectories and ⟨O(t)⟩ = Tr[Oρ(t)] the unconditional ex-
+E[JT ] = (√κ/T ) ∫ T 0 ⟨ ˆSβ(t)⟩dt with E[•] the average over trajectories and ⟨O(t)⟩ = Tr[Oρ(t)] the unconditional ex-
 pectation value. For the estimation error, the error prop-
 agation formula holds [46]
 δφ =
@@ -296,7 +296,7 @@ E[J 2 T ] − E[JT ]2
 ⏐⏐⏐⏐ ∂E[JT ] ∂φ ⏐⏐⏐⏐ −1 , (6)
 which is lower bounded by the QCRB Eq. (2). For
 long measurement times, the time averaged current ap-
-proaches its ensemble mean limT →∞ JT = √κ⟨ ˆSβ ⟩ss
+proaches its ensemble mean limT→∞ JT = √κ⟨ ˆSβ⟩ss
 [75]. Far away from critical points, large deviations
 theory yields a behavior of the standard deviation as√
 E[J 2 T ] − E[JT ]2 ∼ σJT / √ T [82], with the time inde-
@@ -309,7 +309,7 @@ proach in the stationary regime yields (see Appendix C
 and D)
 δφ ≈
 √κ
-2ω| cos(φ − β)| . (7)
+2ω| cos(φ − β)|. (7)
 This agrees with the numerical results presented in
 Fig. 2(a) deep in the stationary regime, and saturates the
 4
@@ -355,8 +355,8 @@ regime, due to a larger variance and smaller susceptibility
 of the homodyne current [see Fig. 2(b)].
 In Fig. 2(a), we also show the error bound (rate)
 for estimation protocols based on the homodyne cur-
-rent, given by [I (h) φ ]−1/2 (crosses), with I (h) φ :=
-limT →∞ I (h) φ (φ0, T )/T . The minimum achievable error
+rent, given by [I(h) φ ]−1/2 (crosses), with I(h) φ :=
+limT→∞ I(h) φ (φ0, T )/T . The minimum achievable error
 is near the transition, while for the time crystal phase
 the error bound displays similar values as the largest
 ones observed in the stationary phase. Protocols that
@@ -364,7 +364,7 @@ exploit temporal correlations in the homodyne current
 [5, 76] may outperform the average-current method in
 this regime. However, for the system sizes and parame-
 ter regimes studied (see Appendix G), the N 4 scaling of
-the QFI does not emerge in I (h) φ . The reason is that the
+the QFI does not emerge in I(h) φ . The reason is that the
 light emitted by the local oscillator is in a coherent state
 and its superposition with the BTC light is therefore not
 sufficient to decode the intricate correlations leading to
@@ -383,9 +383,9 @@ mated by means of an intensity measurement of the
 decoder output [see Fig. 1(c)]. The evolution of the
 emerging cascaded system shown in Fig. 1(b) is described
 by the master equation Eq. (1) with Hamiltonian ˆH =
-ω( ˆSS x + ˆSD x ) − (iκ/2)(e−i∆φ ˆSD + ˆSS − − ei∆φ ˆSS + ˆSD − ), jump op-
-erator ˆL = ˆLcasc = e−i∆φ ˆSS − + ˆSD − , the phase difference
-∆φ = φ − φ′, and the superscript S (D) labels the collec-
+ω( ˆSS x + ˆSD x )−(iκ/2)(e−i∆φ ˆSD + ˆSS −−ei∆φ ˆSS + ˆSD −), jump op-
+erator ˆL = ˆLcasc = e−i∆φ ˆSS − + ˆSD −, the phase difference
+∆φ = φ− φ′, and the superscript S (D) labels the collec-
 tive operators of the source (decoder) [46, 70, 83]. The
 cascaded system features a pure dark state at ∆φ = 0
 [46], which renders the decoder system a perfect absorber
@@ -407,7 +407,7 @@ show in Appendix F.
 In order to assess the potential for measuring the
 phase shift φ using the perfect absorber protocol, we
 first study the FI rate of the full record of emissions
-I (c) φ := limT →∞ I (c) φ (φ0, T )/T [see Fig. 4(a),(b)]. We per-
+I(c) φ := limT→∞ I(c) φ (φ0, T )/T [see Fig. 4(a),(b)]. We per-
 form our analysis focusing on a small system size N = 6,
 finding that for long measurement times, the FI rate ap-
 proaches the long-time QFI rate in both regimes. Notice
@@ -423,16 +423,16 @@ We further illustrate the performance of this proto-
 col by considering a specific estimation strategy based
 on the time averaged intensity IT = (1/T )
 ∫ T
-0 dN (t) of the cascaded system. dN (t) is a random variable tak-
+0 dN(t) of the cascaded system. dN(t) is a random variable tak-
 ing the values 1 if a photon is detected at time t and
-0 otherwise, with average value given by E[dN (t)] =
-κdt⟨ ˆL† casc ˆLcasc(t)⟩ [75]. As in the homodyne case we focus
+0 otherwise, with average value given by E[dN(t)] =
+κdt⟨ˆL† casc ˆLcasc(t)⟩ [75]. As in the homodyne case we focus
 on characterizing the estimation error in the asymptotic
-limit of long measurement times, in which limT →∞ IT =
-κ⟨ ˆL† casc ˆLcasc⟩ss, and the estimation error scales as δφ ∼
+limit of long measurement times, in which limT→∞ IT =
+κ⟨ˆL† casc ˆLcasc⟩ss, and the estimation error scales as δφ ∼
 δφ/
 √
-T , with δφ = σIT /|∂φIT |. Using an HP approach
+T , with δφ = σIT /|∂φIT|. Using an HP approach
 we determine the estimation error in the cascaded sta-
 tionary regime (see Appendix F)
 δφ ≈
@@ -517,7 +517,7 @@ time crystal regime and nearby the perfect absorber con-
 dition ∆φ = 0, we observe lower values of the estimation
 error than in the stationary regime, due to a decrease in
 the variance σIT 2 and a maximum in the susceptibility
-|∂φIT | of the long-measurement-time average intensity.
+|∂φIT| of the long-measurement-time average intensity.
 This maximum moves closer to ∆φ = 0 with increasing
 system size. Note, however, that the optimal operat-
 ing point in the time crystal regime is not directly at
@@ -629,7 +629,7 @@ state ρφ = |ψφ⟩⟨ψφ|, the QFI takes the more simple form
 Fφ(φ, T ) = 4
 (⟨
 ψ′ φ ⏐⏐ψ′ φ ⟩ − | ⟨ ψ′ φ ⏐⏐ψφ ⟩ |2)
-= 4∂φ1 ∂φ2 ln ⟨ψφ1 |ψφ2 ⟩ ,
+= 4∂φ1∂φ2 ln⟨ψφ1|ψφ2⟩ ,
 (A4)
 where
 ⏐⏐ψ′ φ ⟩ = ∂φ |ψφ⟩ is the derivative of the state. In
@@ -638,11 +638,11 @@ global system and environment state at time T can be
 approximated by the matrix product state [48, 54]
 |ψφ⟩ =
 1∑
-i1 ,...,in =0
-Kin · · · Ki1 |χS⟩ ⊗ |i1, . . . , in⟩ , (A5)
+i1,...,in=0
+Kin ··· Ki1 |χS⟩ ⊗ |i1, . . . , in⟩ , (A5)
 where we have discretized time into n steps of size δt,
 and introduced the Kraus operators K0 = 1 − iδt ˆH −
-κδt ˆL† ˆL/2 and K1 = √ κδt ˆLe−iφ. The choice of the Kraus
+κδtˆL† ˆL/2 and K1 = √ κδtˆLe−iφ. The choice of the Kraus
 operators given here assumes an ideal photoncounting
 picture of the emission statistics. A similar description
 can be found, assuming ideal homodyne detection [49].
@@ -653,16 +653,16 @@ the inital system state and |i1, . . . , in⟩ captures the time
 record of detected emissions into a bosonic environment.
 Using the MPS description and the second equation of
 Eq. (A4), the QFI rate in the long-time limit reads
-fφ := lim T →∞
+fφ := lim T→∞
 Fφ(φ, T )
-T = 4∂φ1 ∂φ2 λ0(∆φ)
+T = 4∂φ1∂φ2λ0(∆φ)
 ⏐⏐
 ∆φ=0, (A6)
 where λ0(∆φ) is the eigenvalue with largest real part of
 the deformed master equation
 ∂tρ = L [ρ] + κ
 (
-e−i∆φ − 1 ) ˆLρ ˆL†, (A7)
+e−i∆φ − 1 ) ˆLρˆL†, (A7)
 with L the Lindbladian describing evolution according to
 Eq. (1).
 Alternatively, we determine the QFI by computing the
@@ -674,44 +674,44 @@ yields
 j=1
 Tr
 [
-ρ(tj−1)(−iκδt) ˆL† ˆL ]
+ρ(tj−1)(−iκδt)ˆL† ˆL ]
 δt→0
 −→ −iκ
 ∫ T
 0
 dt Tr
 [
-ρ(t) ˆL† ˆL ]
+ρ(t)ˆL† ˆL ]
 ⟨
 ψ′ φ ⏐⏐ψ′ φ ⟩ = n∑
 j=1
 Tr
 [
-ρ(tj−1)κδt ˆL† ˆL ]
+ρ(tj−1)κδtˆL† ˆL ]
 + 2
 n∑
 j>k=1
 Tr
 [
-κ2δt2 ˆL† ˆL( ˆLρ(tk−1) ˆL†)(τ ) ]
+κ2δt2 ˆL† ˆL(ˆLρ(tk−1)ˆL†)(τ) ]
 δt→0
 −→
 ∫ T
 0
 dt Tr
 [
-ρ(t) ˆL† ˆL ] +
+ρ(t)ˆL† ˆL ] +
 2κ2
 ∫ T
 0
 dt
-∫ T −t
+∫ T−t
 0
-dτ Tr
+dτTr
 [
-ˆL† ˆLeLτ ( ˆLρ(t) ˆL†) ]
+ˆL† ˆLeLτ(ˆLρ(t)ˆL†) ]
 | {z }
-=:C(τ )
+=:C(τ)
 ,
 (A8)
 with tk = kδt, and we defined τ := tj−1 − tk+1. We
@@ -733,17 +733,17 @@ equation
 Appendix B: Time-correlations in the single system
 and the superspin method
 In this section, we compute an approximation to the
-correlation function C(τ ) in the extreme time crystal
+correlation function C(τ) in the extreme time crystal
 limit ω/ωc → ∞ of a BTC, using the superspin method
 developed in [81]. This method uses the vectorized form
 of the Lindbladian superoperator and the density ma-
 trix. This approach assumes the transformation of op-
 erators to vectors according to O = |m⟩⟨n| → |O⟩⟩ =
-|m⟩ ⊗ |n⟩∗. Applying this transformation to the Lindblad
+|m⟩⊗|n⟩∗. Applying this transformation to the Lindblad
 Master Equation Eq. (A9) leads to the matrix equation
 ∂t|ρ⟩⟩ = ˜L|ρ⟩⟩, with the vectorized Lindblad superoper-
 ator [81]
-˜L = ˜L0 + ˜LD = iω ˆJx| {z }
+˜L = ˜L0 + ˜LD = iω ˆJx|{z}
 ˜L0
 − κ 4 ( ˆJ 2 x + ˆ⃗J 2 ) | {z }
 ˜LD
@@ -788,7 +788,7 @@ II
 FIG. 5. Scaling of the QFI rate with N. (a) Square
 root of the system size rescaled long-time limit QFI rate as
 a function of the Rabi frequency ω and for varying system
-sizes N . The dashed lines indicate the saturating value fφ,∞.
+sizes N. The dashed lines indicate the saturating value fφ,∞.
 (b) Square root of the system size rescaled QFI rate as a
 function of the system size N for selected constant values of
 ω/ωc. For I and II, the asymptotic behavior is determined
@@ -810,17 +810,17 @@ eigenvalues as [81]
 λj,jx = iωjx − κ 4 (j2 x + j(j + 1)), (B2)
 where the labels j, jx correspond to the x−basis superspin
 states. We are interested in computing the correlation
-function C(τ ). In the extreme time crystal limit, the
+function C(τ). In the extreme time crystal limit, the
 stationary state approaches the maximally mixed state,
 i.e. ρss ≈ 1/(N + 1) [77, 93]. Thus, to first order the
 correlation function reads [50]
-C(τ ) ≈
+C(τ) ≈
 ∑
 j,jx
-eλj,jx τ ⟨⟨ ˆS+ ˆS−|j, jx⟩⟩⟨⟨j, jx| ˆS− ˆS+⟩⟩/(N + 1),
+eλj,jxτ⟨⟨ ˆS+ ˆS−|j, jx⟩⟩⟨⟨j, jx| ˆS− ˆS+⟩⟩/(N + 1),
 (B3)
 where we used the decomposition eLτ ≈∑
-j,jx eλj,jx τ |j, jx⟩⟩⟨⟨j, jx|. We further simplify this expression by determining the x−basis superspin states,
+j,jx eλj,jxτ|j, jx⟩⟩⟨⟨j, jx|. We further simplify this expression by determining the x−basis superspin states,
 using the rule ˆJα| ˆO⟩⟩ = |[ ˆSα, ˆO]⟩⟩ [50, 81]. For example
 the state corresponding to j = 1, jx = 0 reads up to a
 normalization and phase
@@ -829,7 +829,7 @@ normalization and phase
 (B5)
 We thus conclude |1, 0⟩⟩ = N1,0| ˆSx⟩⟩ and determine the
 normalization up to a phase
-|N1,0|2 = 1 Tr[ ˆS2x ] = 12 N (N + 1)(N + 2) . (B6)
+|N1,0|2 = 1 Tr[ ˆS2x] = 12 N(N + 1)(N + 2). (B6)
 Next, we decompose the superstates | ˆS± ˆS∓⟩⟩ in the
 |j, jx⟩⟩ basis by using the ladder operators in the x−basis
 ˆS(x) ± = ˆSy ± i ˆSz and applying the identity for ladder op-
@@ -878,7 +878,7 @@ superspin
 350
 490 (c)
 ω/ωc = 50
-FIG. 7. Benchmark of the superspin correlation function. Correlation function C(τ ) as a function of time, for different
+FIG. 7. Benchmark of the superspin correlation function. Correlation function C(τ) as a function of time, for different
 Rabi frequencies ω. In all panels, the system size is N = 10. The exact results (blue solid line) are obtained, using numerical
 integration of the Lindblad master equation and the superspin results (red dashed line) represent the evaluation of Eq. (B11).
 With increasing Rabi frequency the agreement between the superspin method and exact evolution increases.
@@ -886,35 +886,35 @@ With increasing Rabi frequency the agreement between the superspin method and ex
 ∝|0,0⟩⟩
 ∓ i 2 ( | ˆS(x) + ⟩⟩ − | ˆS(x) − ⟩⟩ ) | {z }
 ∝(|1,1⟩⟩−|1,−1⟩⟩)
-+ 1 2 ( | ˆS2 x ⟩⟩ − 1 3 | ˆ⃗S2⟩⟩ ) | {z }
++ 1 2 ( | ˆS2 x⟩⟩ − 1 3| ˆ⃗S2⟩⟩ ) | {z }
 ∝|2,0⟩⟩
 + 1 4 ( |( ˆS(x) + )2⟩⟩ + |( ˆS(x) − )2⟩⟩ ) | {z }
 ∝(|2,2⟩⟩+|2,−2⟩⟩)
 , (B7)
-|0, 0⟩⟩ = 4√ N + 1N (N + 2) | ˆ⃗S2⟩⟩, |1, ±1⟩⟩ =
+|0, 0⟩⟩ = 4√ N + 1N(N + 2)| ˆ⃗S2⟩⟩, |1,±1⟩⟩ =
 √
 6
-N (N + 1)(N + 2) | ˆS(x) ± ⟩⟩, (B8)
+N(N + 1)(N + 2)| ˆS(x) ± ⟩⟩, (B8)
 |2, 0⟩⟩ =
 √
 180
-(N − 1)N (N + 1)(N + 2)(N + 3)
+(N − 1)N(N + 1)(N + 2)(N + 3)
 (
-| ˆS2 x ⟩⟩ − 1 3 | ˆS2⟩⟩ ) , (B9)
-|2, ±2⟩⟩ =
+| ˆS2 x⟩⟩ − 1 3| ˆS2⟩⟩ ) , (B9)
+|2,±2⟩⟩ =
 √
 30
-(N − 1)N (N + 1)(N + 2)(N + 3) |( ˆS(x) ± )2⟩⟩. (B10)
+(N − 1)N(N + 1)(N + 2)(N + 3)|( ˆS(x) ± )2⟩⟩. (B10)
 where the basis states underset in Eq. (B7) are given by
 Eqs. Eq. (B8) - Eq. (B10). We chose the normalization
 constants to be real. With this decomposition and the
-respective eigenvalues λj,jx , we compute the correlation
+respective eigenvalues λj,jx, we compute the correlation
 function as
-C(τ ) ≈ N (N + 2)
+C(τ) ≈ N(N + 2)
 [
-N (N + 2)
-36 − e−3κτ /4 cos(ωτ ) 12
-+ N 2 + 2N − 3 240 ( e−5κτ /2 cos(2ωτ ) + e−3κτ /2 3 )] .
+N(N + 2)
+36 − e−3κτ/4 cos(ωτ) 12
++ N 2 + 2N − 3 240 ( e−5κτ/2 cos(2ωτ) + e−3κτ/2 3 )] .
 (B11)
 With this expression, we compute the QFI, which yields
 the result in Eq. (4) in the extreme time crystal limit
@@ -929,26 +929,26 @@ rameter φ via continuous monitoring of the decoder out-
 9
 put intensity IT = (1/T )
 ∫ T
-0 dN (t). The statistics of the
+0 dN(t). The statistics of the
 number of photon emissions until time T , M =
 ∫ T
-0 dN (t), are described by a Laplace transform of the probability
+0 dN(t), are described by a Laplace transform of the probability
 distribution, yielding the generating function [94]
 Zc(s, ∆φ) :=
 ∞∑
-M =0
-pM (T, ∆φ)e−sM , (C1)
-with the probability pM (T, ∆φ) of observing M emis-
+M=0
+pM(T, ∆φ)e−sM, (C1)
+with the probability pM(T, ∆φ) of observing M emis-
 sions until time T . The moments of the photon count at
 time T are then given by derivatives of Zc. In the long-
 time limit, the generating function has the large deviation
-form Zc(s) ∼ eT θc (s,∆φ) with the large deviation function
+form Zc(s) ∼ eTθc(s,∆φ) with the large deviation function
 θc(s, ∆φ) [94]. Zc, pM and θc inherit a ∆φ-dependence
 from the cascaded Master equation, since the operators
 ˆLcasc and the stationary state ρss depend on ∆φ in the
 cascaded system. θc(s, ∆φ) is computed as the dominant
 eigenvalue of the tilted master equation [46, 94–96]
-∂tρ = Lcasc[ρ] + (e−s − 1) ˆLcascρ ˆL† casc, (C2)
+∂tρ = Lcasc[ρ] + (e−s − 1)ˆLcascρˆL† casc, (C2)
 with the physical Lindbladian Lcasc of the cascaded sys-
 tem and a bias described by s. For s = 0, Eq. (C2) gen-
 erates the physical dynamics and for s ̸= 0 it generates
@@ -959,15 +959,15 @@ the large deviations function θc(s, ∆φ) as
 T
 , with δφ :=
 √
-∂2s θc(s, ∆φ)
+∂2sθc(s, ∆φ)
 |∂φ∂sθc(s, ∆φ)|
 ⏐⏐⏐⏐
 s=0
 = σIT
-|∂φIT | ,
+|∂φIT|,
 (C3)
 with the time rescaled standard deviation σIT =√
-∂2s θc(s, ∆φ)|s=0, and the derivative of the long-time av-
+∂2sθc(s, ∆φ)|s=0, and the derivative of the long-time av-
 eraged intensity −∂φ∂sθc(s, ∆φ)|s=0 = ∂φIT . It follows
 immediately that the estimation error decreases with
 measurement time as δφ ∼ 1/
@@ -978,16 +978,16 @@ quantum limit for long measurement times.
 In the main text, we consider the time averaged homo-
 dyne current JT = (1/T )
 ∫ T
-0 Jβ (t)dt = KT /T , with the time integrated homodyne current KT . Its moments are
+0 Jβ(t)dt = KT /T , with the time integrated homodyne current KT . Its moments are
 determined by the generating function
 Zh(s, φ − β) =
 ∫
-dKe−sK pK (T, φ − β), (C4)
-where pK (T, φ − β) = P (KT = K) is the probability
+dKe−sKpK(T, φ − β), (C4)
+where pK(T, φ − β) = P (KT = K) is the probability
 density of observing KT = K. For long times T , Zh
-acquires the large deviation form Zh(s) ∼ eT θh(s,φ−β)
+acquires the large deviation form Zh(s) ∼ eTθh(s,φ−β)
 [11], with the large deviation function θh(s, φ − β). Zh,
-pK and θh inherit a φ − β dependence from Jβ . θh is
+pK and θh inherit a φ − β dependence from Jβ. θh is
 computed as the eigenvalue with largest real part of the
 deformed master equation [11]
 ∂tρ = L[ρ] − s√κ ( ˆS−ei(β−φ)ρ + ρ ˆS+e−i(β−φ) ) + s2 2 ρ,
@@ -995,25 +995,25 @@ deformed master equation [11]
 with the physical Lindbladian of a single BTC L. For
 s → 0, the physical evolution is recovered. JT ap-
 proaches its ensemble average in the long-time limit,
-as in a law of large numbers, yielding limT →∞ JT =
-limT →∞ E[JT ] = limT →∞ E[KT ]/T = −∂sθh(s, φ − β)
-[75], and its variance behaves as limT →∞ E[J 2 T ]−E[JT ]2 =
-limT →∞ ∂2 s θh(s, φ − β)/T . The estimation error for mea-
+as in a law of large numbers, yielding limT→∞ JT =
+limT→∞ E[JT ] = limT→∞ E[KT ]/T = −∂sθh(s, φ − β)
+[75], and its variance behaves as limT→∞ E[J 2 T ]−E[JT ]2 =
+limT→∞ ∂2 sθh(s, φ− β)/T . The estimation error for mea-
 suring φ via monitoring of the long-time averaged homo-
 dyne current thus is approximated by
 δφ ∼ δφ√
 T
 , with δφ :=
 √
-∂2s θh(s, φ − β)
+∂2sθh(s, φ − β)
 |∂φ∂sθh(s, φ − β)|
 ⏐⏐⏐⏐
 s=0
 = σJT
-|∂φJT | ,
+|∂φJT|,
 (C6)
 with the time rescaled standard deviation σJT :=√
-∂2s θh(s, φ − β)|s=0, the time rescaled estimation error
+∂2sθh(s, φ − β)|s=0, the time rescaled estimation error
 δφ and the derivative of the homodyne current in the
 long-time limit ∂φJT := −∂φ∂sθh(s, φ − β)|s=0. Similar
 to the estimation error in the cascaded measurement pro-
@@ -1060,16 +1060,16 @@ inserting the expanded operators in the Lindblad master
 equation. However, it is helpful to account for the physi-
 cal behaviour of the system before. The critical frequency
 10
-scales with the system size as ωc = N κ/2 = Sκ. This
+scales with the system size as ωc = Nκ/2 = Sκ. This
 extensive character of the Rabi frequency is accounted
 for by rescaling according to
 ω = ˜ωS, τ = St, (D5)
 where also the time scale of the dynamics is rescaled.
 With the rescaled operators and parameters, the Lind-
 blad master equation is obtained
-∂τ ρ = −i˜ωS[ ˆmx, ρ] + κS
+∂τρ = −i˜ωS[ ˆmx, ρ] + κS
 (
-ˆm−ρ ˆm+ − 1 2 { ˆm+ ˆm−, ρ} ) .
+ˆm−ρ ˆm+ − 1 2{ ˆm+ ˆm−, ρ} ) .
 (D6)
 By expanding the density matrix ρ = ∑∞ l=0 ϵlρl and set-
 ting the right-hand side of Eq. (D6) equal to zero, we
@@ -1087,12 +1087,12 @@ from which β is determined to β =
 regime where ˜ω ≤ κ, i.e. the stationary regime. For
 the dominant order of the rescaled ladder operators, we
 obtain
-m±,0 = ± i˜ω κ . (D8)
+m±,0 = ±i˜ω κ . (D8)
 The term of O(1) of the rescaled Lindblad master equa-
 tion yields
-∂τ ρ0 = κ
+∂τρ0 = κ
 (
-ˆm−,1ρ0 ˆm+,1 − 1 2 { ˆm+,1 ˆm−,1, ρ0} ) , (D9)
+ˆm−,1ρ0 ˆm+,1 − 1 2{ ˆm+,1 ˆm−,1, ρ0} ) , (D9)
 which we solve for the stationary state by the ansatz
 ρ0,ss = |E0⟩⟨E0|, where the state |E0⟩ is annihilated by
 the fluctuation of the lowering operator ˆm−,1. By ex-
@@ -1120,7 +1120,7 @@ we arrive at the stationary state
 ∞∑
 n=1
 (−1)n
-( B
+(B
 A
 )n √ (2n − 1)!!
 2n!! |2n⟩ .
@@ -1135,7 +1135,7 @@ In order to determine an expression for the QFI, we an-
 alyze the deformed master equation Eq. (A7). Inserting
 the rescaled operators and parameters yields the rescaled
 deformed master equation
-∂τ ρ = L[ρ] +
+∂τρ = L[ρ] +
 (
 e−i∆φ − 1 ) κS ˆm−ρ ˆm+. (D12)
 We make an ansatz for the dominant eigenstate similar
@@ -1155,7 +1155,7 @@ mφ1 −,0 + 1√ S ˆmφ1 −,1 + ... ) |Eφ1 0 ⟩ , (D14)
 (
 mφ2 −,0 + 1√ S ˆmφ2 −,1 + ... ) . (D15)
 With this ansatz, the deformed master equation yields
-∂τ ρ0 = L[ρ0] +
+∂τρ0 = L[ρ0] +
 (
 e−i∆φ − 1 ) κS ( mφ1 −,0 + 1√ S ˆmφ1 −,1 + ... ) |Eφ1 0 ⟩⟨Eφ2 0 | ( mφ2 −,0 + 1√ S ˆmφ2 −,1 + ... ) , (D16)
 with ∆φ := φ1 − φ2 and mφ ±,0 = m±,0 = ±i˜ω/κ as
@@ -1173,7 +1173,7 @@ e−i∆φ − 1 ) κS ˜ω2
 (
 e−i∆φ − 1 ) S ˜ω2
 κ| {z }
-=:˜λ0 (φ1 ,φ2 )
+=:˜λ0(φ1,φ2)
 ρ0.
 (D17)
 11
@@ -1195,23 +1195,23 @@ line), for N = 30, and in the stationary regime ω/ωc = 0.5.
 The next-to-dominant term vanishes, because
 ˆmφ −,1 |Eφ 0 ⟩ = 0. Thus, one finds for the dominant
 eigenvalue of the deformed master equation in leading
-order, λ0(∆φ) = S ˜λ0(∆φ), where the factor of S comes
+order, λ0(∆φ) = S˜λ0(∆φ), where the factor of S comes
 from the previous rescalings Eq. (D5). This expression
 is benchmarked with results from diagonalization of
 Eq. (A7) in Fig. 8. In the stationary regime, the QFI
 rate in the long-time limit thus has the compact form
-fφ = lim T →∞
+fφ = lim T→∞
 Fφ(φ, T )
-T = 4∂φ1 ∂φ2 λ0
+T = 4∂φ1∂φ2λ0
 ⏐⏐
-φ1 =φ2
-= 4∂φ1 ∂φ2
+φ1=φ2
+= 4∂φ1∂φ2
 (
-e−i(φ1 −φ2 ) − 1 ) S2 ˜ω2
+e−i(φ1−φ2) − 1 ) S2˜ω2
 κ
 ⏐⏐
-φ1 =φ2
-= 4 ω2
+φ1=φ2
+= 4ω2
 κ .
 (D18)
 2. Estimation error for the homodyne protocol
@@ -1220,14 +1220,14 @@ error of the parameter φ via homodyne detection, using
 the HP approach. With the rescaled parameters Eq. (D5)
 and the expanded operators Eq. (D3), the deformed mas-
 ter equation for the homodyne current Eq. (C5) reads
-∂τ ρ = L[ρ] + s√κ ( ˆm−ei(β−φ)ρ + ρ ˆm+e−i(β−φ) ) + s2 2 ρ S .
+∂τρ = L[ρ] + s√κ ( ˆm−ei(β−φ)ρ + ρ ˆm+e−i(β−φ) ) + s2 2 ρ S .
 (D19)
 As an ansatz for the dominant eigensatate we choose the
 vacuum of the fluctuations ρ0 = |E0⟩⟨E0|. Inserting on
 the right hand side and using the relations Eq. (D8) yields
 to leading order
 s√κ { ei(β−φ)(m−,0 + ˆm−,1 + . . . )ρ0 + ρ0(m+,0 + ˆm+,1 + . . . )e−i(φ−β) } + s2 2 ρ0 S
-≈ s√κ i˜ω κ ( e−i(β−φ) − ei(β−φ) ) ρ0 + s2 2 ρ0 S , (D20)
+≈ s√κi˜ω κ ( e−i(β−φ) − ei(β−φ) ) ρ0 + s2 2 ρ0 S , (D20)
 where we included the term s2/(2S), since it defines the
 variance of the homodyne current, but neglected terms
 with ˆm±,2, which are also of O(ϵ2), but only contribute to
@@ -1239,13 +1239,13 @@ where, due to the rescaling of Eq. (C5), θh(s, φ − β) =
 S ˜θh(s, φ − β). For the estimation error, this means
 δφ =
 √
-∂s2 θh(s, φ − β)
+∂s2θh(s, φ − β)
 (∂φ∂˜sθh(˜s, φ − β))2
 ⏐⏐⏐⏐
 ˜s=0
 =
 √κ
-2ω| cos(β − φ)| .
+2ω| cos(β − φ)|.
 (D22)
 This result is numerically benchmarked with results from
 diagonalization of Eq. (C5) as shown in Fig. 9.
@@ -1261,7 +1261,7 @@ jectory of emissions {i1, . . . , in} in small but finite time
 bins of size δt over a measurement time T = nδt by
 continuously monitoring the decoder output. This is for-
 mally implemented by the measurement
-ΠDE {ij } = U † DE(T )Π{ij }UDE(T ), (E1)
+ΠDE {ij} = U † DE(T )Π{ij}UDE(T ), (E1)
 acting on the decoder and emission field state ρD(0) ⊗
 ρE(T ) before their interaction. ρD(0) = |χD(0)⟩⟨χD(0)|
 12
@@ -1301,34 +1301,34 @@ critical Rabi frequency, but is small in a large portion of the
 stationary regime.
 is the decoder initial state and ρE(T ) describes the emis-
 sion field at time T , after the interaction with the source.
-Π{ij } = ⨂n j=1 |ij ⟩ ⟨ij | is the projector on the observed
+Π{ij} = ⨂n j=1 |ij⟩⟨ij| is the projector on the observed
 trajectory in the basis of the source and decoder emis-
 sion field time bin modes, interacting sequentially with
 the source and decoder [97]. UDE is a unitary, describ-
 ing the joint evolution of the decoder and emission field.
 In the MP description of the decoder and emission field
 state, this unitary is a MP Operator (MPO). The result-
-ing measurement ΠDE {ij } thus inherits a MP structure.
+ing measurement ΠDE {ij} thus inherits a MP structure.
 The global system and emission field state is a pure
 MPS, |ψφ⟩, with the true value φ inscribed. Any projec-
 tive measurement {ΠSE k } of the state |ψφ⟩ containing the
-projector ΠSE 0 = |ψφ′ ⟩⟨ψφ′ | is optimal [74, 98–100] in the
+projector ΠSE 0 = |ψφ′⟩⟨ψφ′| is optimal [74, 98–100] in the
 vicinity of φ′, in the sense that it saturates the QCRB
 evaluated at φ′. By tuning φ′ to φ′ = φ, the projec-
 tive measurement {ΠSE k } becomes optimal for the true
-realization of φ. For ΠDE {ij } to be optimal, it has to obey
+realization of φ. For ΠDE {ij} to be optimal, it has to obey
 the same emission field structure as ΠSE 0 for at least one
-specific trajectory {mj }, yielding the condition
-UDE(φ′, T ) [ ΠSE 0 ⊗ ρD (0) ] U † DE(φ′, T )
-= Π{mj } ⊗ ρSD(φ′, T ). (E2)
+specific trajectory {mj}, yielding the condition
+UDE(φ′, T ) [ ΠSE 0 ⊗ ρD(0) ] U † DE(φ′, T )
+= Π{mj} ⊗ ρSD(φ′, T ). (E2)
 Physically, the unitary UDE(φ′, T ) transforms the source
 and emission field state ΠSE 0 into the specific trajectory
-{mj } of the emission field as described by the projector
-Π{mj }, for φ = φ′. In this transformation the source
+{mj} of the emission field as described by the projector
+Π{mj}, for φ = φ′. In this transformation the source
 and decoder evolve into a general state ρSD(φ′, T ), which
 is discarded. UDE and ρSD inherit a dependence on φ′
 from ΠSE 0 . A convenient choice for the target trajectory
-is the vacuum {mj } = {0, 0, . . . , 0}, which describes a
+is the vacuum {mj} = {0, 0, . . . , 0}, which describes a
 dark decoder output and renders the decoder a perfect
 absorber.
 A general construction of a decoder satisfying Eq. (E2)
@@ -1336,7 +1336,7 @@ can be challenging. However, in the long-time limit,
 a convenient construction can be found, if the source
 evolves according to a time-homogeneous master equa-
 tion with support for a stationary state ρS,ss =∑d
-k=1 pk,ss(φ′) |kss(φ′)⟩S S⟨kss(φ′)| at a parameter value
+k=1 pk,ss(φ′)|kss(φ′)⟩S S⟨kss(φ′)| at a parameter value
 φ′. In the stationary regime (ω < ωc), the source sta-
 tionary state is well approximated by the pure station-
 ary state ρS,ss = |E0⟩S S⟨E0| [see Eq. (D11)]. In such
@@ -1348,7 +1348,7 @@ and decoder stationary state |E0⟩D = W0 |E0⟩S are equal.
 The decoder is assumed to have the same Hilbert space
 dimension as the source, and W0 is an arbitrary unitary.
 The stationary state of the source-decoder system then
-reads |ψ⟩ = |E0⟩S ⊗ |E0⟩D. At φ = φ′, this state is a pure
+reads |ψ⟩ = |E0⟩S⊗|E0⟩D. At φ = φ′, this state is a pure
 dark state, as is shown in [46]. With the choice
 W0 = exp
 [
@@ -1356,7 +1356,7 @@ iπ ˆSS z
 ]
 , (E3)
 the decoder operators are ˆHD = ω ˆSD x and ˆLD =
-κe−iφ′ ˆSD − , with ˆSD α acting on the decoder Hilbert space
+κe−iφ′ ˆSD −, with ˆSD α acting on the decoder Hilbert space
 and ˆSS α on the source Hilbert space. This means that the
 optimal decoder is an identical copy of the source with a
 phase shift φ′ imprinted on emitted photons.
@@ -1369,9 +1369,9 @@ tionary regime (ω < ωc,casc) similar to [46]. We start as
 before with the HP transformation
 ˆSi + = ˆb† i
 √
-2S − ˆb† i ˆbi, ˆSi − =
+2S − ˆb† iˆbi, ˆSi − =
 √
-2S − ˆb† i ˆbiˆbi, (F1)
+2S − ˆb† iˆbiˆbi, (F1)
 where the index i indicates the operators of the source
 (i = S) and of the decoder (i = D). Assuming a large
 displaced state for both subsystems, we shift the bosonic
@@ -1392,7 +1392,7 @@ where ki = 2 − |βi|2 and mi +,0 = β∗ i √ki. Inserting the
 rescaled operators and rescaled parameters Eq. (D5) in
 the Lindblad master equation for the cascaded system
 yields
-∂τ ρss = −iS ˜ω[ ˆmS x + ˆmD x , ρss]
+∂τρss = −iS ˜ω[ ˆmS x + ˆmD x , ρss]
 − κ 2 S[e−i∆φ ˆmD + ˆmS − − ei∆φ ˆmS + ˆmD −, ρss]
 + κSD[e−iφ ˆmS − + e−iφ′ ˆmD −]ρss
 !
@@ -1401,7 +1401,7 @@ yields
 which we want to solve for the stationary state ρss. By
 expanding the density matrix ρ = ∑∞ l=0 ϵlρl, we find up
 to order O(ϵ) self-consistency relations
-mS ±,0 = ± i˜ω κ , mD ±,0 = ± i˜ω κ (1 − 2e±i∆φ). (F5)
+mS ±,0 = ±i˜ω κ , mD ±,0 = ±i˜ω κ (1 − 2e±i∆φ). (F5)
 With the solution for the zero order moments of the lad-
 der operators, we determine the fields βi as
 βS = −i
@@ -1409,7 +1409,7 @@ der operators, we determine the fields βi as
 1 −
 √
 1 − (˜ω/κ)2,
-βD = − i˜ω κ 1 − 2e−i∆φ √ 1 + √ 1 − (˜ω2/κ2)(5 − 4 cos(∆φ)) . (F6)
+βD = −i˜ω κ 1 − 2e−i∆φ √ 1 + √ 1 − (˜ω2/κ2)(5 − 4 cos(∆φ)) . (F6)
 This solution is only valid in the regime ˜ω2 ≤ κ2/(5 −
 4 cos(∆φ)) or in other terms, we obtain an additional
 transition line for the cascaded system along ωc,casc =
@@ -1417,14 +1417,14 @@ transition line for the cascaded system along ωc,casc =
 √
 5 − 4 cos(∆φ), with the single system critical fre-
 quency ωc. The next to leading order term yields
-∂τ ρ0 = − κ 2 [e−i∆φ ˆmD +,1 ˆmS −,1 − ei∆φ ˆmS +,1 ˆmD −,1, ρ0]
+∂τρ0 = −κ 2 [e−i∆φ ˆmD +,1 ˆmS −,1 − ei∆φ ˆmS +,1 ˆmD −,1, ρ0]
 + κD[e−iφ ˆmS −,1 + e−iφ′ ˆmD −,1]ρ0 ! = 0. (F7)
 We solve this by the ansatz
 ρ0,ss = (
 ⏐⏐ES 0 ⟩ ⊗ ⏐⏐ED 0 ⟩ )( ⟨ ES 0 ⏐⏐ ⊗ ⟨ ED 0 ⏐⏐), (F8)
 with the vacuum of the fluctuations ˆmi −,1 ⏐⏐Ei 0 ⟩ = 0. By
 writing out the fluctuations as ˆmi −,1 = Aiˆbi + Biˆb† i with
-BS = − 1 −
+BS = −1 −
 √
 1 − ˜ω2/κ2
 2√kS , (F9)
@@ -1514,7 +1514,7 @@ states of the respective fluctuations
 |0⟩i +
 ∞∑
 n=1
-( −Bi
+(−Bi
 Ai
 )n √ (2n − 1)!!
 2n!! |2n⟩i
@@ -1550,8 +1550,8 @@ mD z
 ωct
 (c) ω/ωc = 4
 FIG. 12. Cascaded system mean field quantities. Mean field expectation value of the z−magnetization
-limN →∞(2/N )⟨ ˆSi z⟩ = mi z, with i = S for the source (blue solid line) and i = D the decoder (red dashed line), for differ-
-ent positions in the phase diagram. ωc = N κ/2 is the critical frequency and both ω and t are measured in units of ωc to obtain
+limN→∞(2/N)⟨ ˆSi z⟩ = mi z, with i = S for the source (blue solid line) and i = D the decoder (red dashed line), for differ-
+ent positions in the phase diagram. ωc = Nκ/2 is the critical frequency and both ω and t are measured in units of ωc to obtain
 a well-defined limit. For all panels, ∆φ = π. (a) ω/ωc = 0.1, with source and decoder in the stationary regime. (b) ω/ωc = 0.5,
 with the source in the stationary regime and the decoder displaying time crystal behavior. (c) ω/ωc = 4, with both source and
 decoder in the time crystal regime.
@@ -1575,20 +1575,20 @@ state.
 protocol in the stationary regime
 Inserting the rescaled parameters Eq. (D5) and opera-
 tors Eq. (F2) in the tilted master equation Eq. (C2) yields
-∂τ ρ = L[ρ] + κS(e−s − 1)(e−iφ ˆmS − + e−iφ′ ˆmD −)ρ(eiφ ˆmS + + eiφ′ ˆmD +). (F14)
+∂τρ = L[ρ] + κS(e−s − 1)(e−iφ ˆmS − + e−iφ′ ˆmD −)ρ(eiφ ˆmS + + eiφ′ ˆmD +). (F14)
 For the dominant eigenstate we choose the ansatz as in
 Eq. (F8), ρ0,ss = (
 ⏐⏐ES 0 ⟩ ⊗ ⏐⏐ED 0 ⟩ )( ⟨ ES 0 ⏐⏐ ⊗ ⟨ ED 0 ⏐⏐). Inserting this ansatz on the right hand side and only considering the leading terms in the expansion of the operators yields
 the dominant eigenvalue
 θc(s, ∆φ) ≈ κS2(e−s − 1)(mS −,0mS +,0 + mD −,0mD +,0 + e−i∆φmS −,0mD +,0 + ei∆φmD −,0mS +,0
 = S2(e−s − 1) ˜ω2
-κ 2(1 − cos(∆φ)) = 2(e−s − 1) ω2 κ (1 − cos(∆φ)), (F15)
+κ 2(1 − cos(∆φ)) = 2(e−s − 1)ω2 κ (1 − cos(∆φ)), (F15)
 which is benchmarked with data obtained by diagonal-
 ization of Eq. (C2) in Fig. 11. From this, the estimation
 error is computed as
 δφ =
 √
-∂2s θc(s, ∆φ)
+∂2sθc(s, ∆φ)
 |∂φ∂sθc(s, ∆φ)|
 ⏐⏐
 s=0 =
@@ -1600,39 +1600,39 @@ Note that this approximation only holds in the cascaded
 stationary regime for ω < ωc,casc.
 2. Mean-field operators for the source-decoder
 system
-We define the rescaled operators as ˆmi,N α = 2 ˆSi α/N ,
+We define the rescaled operators as ˆmi,N α = 2 ˆSi α/N,
 with α ∈ {x, y, z} and (i = S) for the source and (i = D)
 for the decoder. In the limit N → ∞, these operators
-converge to multiples of the identity, i.e. limN →∞ ˆmi,N α =
-limN →∞⟨ ˆmi,N α ⟩ =: mi α [31, 101, 102]. As in the main text
+converge to multiples of the identity, i.e. limN→∞ ˆmi,N α =
+limN→∞⟨ ˆmi,N α ⟩ =: mi α [31, 101, 102]. As in the main text
 we consider the maximally polarized sector with total
 angular momentum of the subsystems S = N/2. While
 15
 the time evolution of the density matrix is given by a Lindblad master equation, the evolution of expectation
 values is given by an adjoint Lindblad master equation
 ∂t⟨ ˆmN α ⟩ = − iω
-⟨ [
+⟨[
 ˆmN α , ˆSS x + ˆSD x
 ]⟩
-− κ 2 ⟨ [ ˆmN α , e−i∆φ ˆSD + ˆSS − − ei∆φ ˆSS + ˆSD − ]⟩
+− κ 2 ⟨[ ˆmN α , e−i∆φ ˆSD + ˆSS − − ei∆φ ˆSS + ˆSD − ]⟩
 + κ
-⟨ (
+⟨(
 eiφ ˆSS + + eiφ′ ˆSD + ) ˆmN α ( e−iφ ˆSS − + e−iφ′ ˆSD − )⟩
-− κ 2 ⟨ {( eiφ ˆSS + + eiφ′ ˆSD + ) ( e−iφ ˆSS − + e−iφ′ ˆSD − ) , ˆmN α }⟩ .
+− κ 2 ⟨{( eiφ ˆSS + + eiφ′ ˆSD + )( e−iφ ˆSS − + e−iφ′ ˆSD − ) , ˆmN α }⟩ .
 (F17)
 In a first step, this yields the equations of motion for the
 expectation values ⟨ ˆmi,N α ⟩. We then continue by defining
-ωc = N κ/2, and rescaling time and the Rabi frequency
+ωc = Nκ/2, and rescaling time and the Rabi frequency
 as τ = St, ω = S ˜ω. With this rescaling, we then take the
 thermodynamic limit, assuming that expectation values
-factor as ⟨ ˆmi,N α ˆmj,N β ⟩ N →∞ −→ ⟨ ˆmi,N α ⟩⟨ ˆmj,N β ⟩. With this we
+factor as ⟨ ˆmi,N α ˆmj,N β ⟩ N→∞ −→ ⟨ ˆmi,N α ⟩⟨ ˆmj,N β ⟩. With this we
 find the equations of motion
-∂τ mS x = κmS x mS z (F18)
-∂τ mS y = −˜ωmS z + κmS y mS z (F19)
-∂τ mS z = ˜ωmS y − κ [ (mS x )2 + (mS y )2] (F20)
-∂τ mD x = κ [ mD x mD z + 2mS x mD z cos(∆φ) − 2mS y mD z sin(∆φ) ] (F21)
-∂τ mD y = −˜ωmD z + κ [ mD z mD y + 2mS x mD z sin(∆φ) + 2mS y mD z cos(∆φ) ] (F22)
-∂τ mD z = ˜ωmD y − 2κ [( mS x mD x + mS y mD y ) cos(∆φ) + ( mS x mD y − mS y mD x ) sin(∆φ)) ] − κ [ (mD x )2 + (mD y )2] . (F23)
+∂τmS x = κmS xmS z (F18)
+∂τmS y = −˜ωmS z + κmS ymS z (F19)
+∂τmS z = ˜ωmS y − κ [ (mS x)2 + (mS y)2] (F20)
+∂τmD x = κ [ mD x mD z + 2mS xmD z cos(∆φ) − 2mS ymD z sin(∆φ) ] (F21)
+∂τmD y = −˜ωmD z + κ [ mD z mD y + 2mS xmD z sin(∆φ) + 2mS ymD z cos(∆φ) ] (F22)
+∂τmD z = ˜ωmD y − 2κ [( mS xmD x + mS ymD y ) cos(∆φ) + ( mS xmD y − mS ymD x ) sin(∆φ)) ] − κ [ (mD x )2 + (mD y )2] . (F23)
 The operators ( ˆmi)2 commute with all components of
 the angular momentum, meaning that the expectation
 values ⟨( ˆmi)2⟩ are conserved, and due to the maximum
@@ -1675,14 +1675,14 @@ tors. At time t, the Kraus operator conditioned on the
 101
 102
 103
-I (h) ϕ /(κt)
+I(h) ϕ /(κt)
 (a)
 0.2 0.6 1.0 1.4 1.8 2.2 2.6
 ω/ωc
 0.0
 0.6
 1.2
-1.8I (h) ϕ /(κtN 2)
+1.8I(h) ϕ /(κtN 2)
 (b) N=10
 N=20
 N=30
@@ -1693,7 +1693,7 @@ N=40
 101
 102
 103
-I (h) ϕ /(κt)
+I(h) ϕ /(κt)
 (c)
 0.2 0.6 1.0 1.4 1.8 2.2 2.6
 ω/ωc
@@ -1701,7 +1701,7 @@ I (h) ϕ /(κt)
 0.2
 0.4
 0.6
-0.8I (h) ϕ /(κtN 2)
+0.8I(h) ϕ /(κtN 2)
 (d)
 FIG. 13. Long-time FI rate of the homodyne current. Parameter values: (a), (b) φ − β = 0; (c), (d) φ − β = π/4. The
 FI rates have been obtained by sampling 1000 trajectories. Error bars represent the Monte-Carlo errors multiplied by a factor
@@ -1719,7 +1719,7 @@ the chosen homodyne phase.
 Assuming a pure initial state, the unnormalized con-
 ditional state for a given homodyne trajectory at time t
 is given by:
-| ˜ψt⟩ = KJt KJt−δt . . . KJδt |ψ0⟩. (G3)
+| ˜ψt⟩ = KJtKJt−δt . . . KJδt|ψ0⟩. (G3)
 The full homodyne measurement record is the set:
 Jt = {Jδt, . . . , Jt−δt, Jt}, (G4)
 which uniquely specifies the quantum trajectory. Each
@@ -1729,19 +1729,19 @@ computed from the unnormalized conditional state [49,
 62, 75].
 The Fisher information associated with the homodyne
 monitoring record up to time t for estimating φ around
-φ0 is defined as I (h) φ (φ0, t) = E [( ∂φ log P (Jt|φ0) )2] .
+φ0 is defined as I(h) φ (φ0, t) = E [( ∂φ log P (Jt|φ0) )2] .
 The ensemble average E can be evaluated using the
 Monte-Carlo method of Ref. [62]: one generates many
 homodyne trajectories, computes the Fisher information
 contribution for each trajectory, and finally averages over
 the ensemble. Following the method of Ref. [62], the
 Fisher information can be expressed as:
-I (h) φ (φ0, t) = E [( ⟨ϕt|ψt⟩ + ⟨ψt|ϕt⟩ )2] , (G5)
+I(h) φ (φ0, t) = E [( ⟨ϕt|ψt⟩ + ⟨ψt|ϕt⟩ )2] , (G5)
 where the auxiliary vector |ϕt⟩ is propagated alongside
 the conditional state |ψt⟩ for each homodyne realization.
 Its evolution is given by
-|ϕt⟩ = (∂φKJt )|ψt−δt⟩ + KJt |ϕt−δt⟩√
-⟨ψt−δt|K † Jt KJt |ψt−δt⟩ . (G6)
+|ϕt⟩ = (∂φKJt)|ψt−δt⟩ + KJt|ϕt−δt⟩√
+⟨ψt−δt|K† JtKJt|ψt−δt⟩ . (G6)
 2. Method of computation for ideal photocounting
 Similarly, assuming unit detection efficiency and dis-
 cretizing time as before, photocounting trajectories for
@@ -1756,16 +1756,16 @@ K0 = 1 − iδt
 + ˆHcasc(∆φ)
 ]
 (G7)
-− κδt 2 ˆL† casc(∆φ) ˆLcasc(∆φ), (G8)
+− κδt 2 ˆL† casc(∆φ)ˆLcasc(∆φ), (G8)
 K1 =
 √
-κδt ˆLcasc(∆φ), (G9)
+κδtˆLcasc(∆φ), (G9)
 with the cascaded Hamiltonian ˆHcasc(∆φ) =
-−(iκ/2)(e−i∆φ ˆSD + ˆSS − − ei∆φ ˆSS + ˆSD − ), and cascaded
+−(iκ/2)(e−i∆φ ˆSD + ˆSS − − ei∆φ ˆSS + ˆSD −), and cascaded
 jump operator ˆLcasc(∆φ) = e−i∆φ ˆSS − + ˆSD − depending
 only on the phase difference ∆φ = φ − φ′. Assuming
 pure initial states, the state at time t reads
-| ˜ψt⟩ = Kit Kit−δt · · · Kiδt |ψ0⟩ , (G10)
+| ˜ψt⟩ = KitKit−δt ··· Kiδt |ψ0⟩ , (G10)
 where the index it = 0, 1 indicates whether a photon is
 detected at time t. The full record of emissions is the set
 of indices
@@ -1775,12 +1775,12 @@ on the parameter of interest φ. This probability is com-
 puted from the unnormalized conditional state. As in
 the case of homodyne detection, the Fisher information
 associated with the record of emissions up to time t
-for estimating φ around φ0 is defined as I (c) φ (φ0, t) =
+for estimating φ around φ0 is defined as I(c) φ (φ0, t) =
 E[(∂φ log P (It|φ0))2], where E is the ensemble average
 over trajectories, which we evaluate using the method
 of Ref. [62]. Following the derivation of Ref. [62], the
 Fisher information simplifies to
-I (c) φ (φ0, t) = E[(⟨ϕt|ψt⟩ + ⟨ψt|ϕt⟩)2], (G12)
+I(c) φ (φ0, t) = E[(⟨ϕt|ψt⟩ + ⟨ψt|ϕt⟩)2], (G12)
 where the auxiliary vector |ϕt⟩ is defined as before but
 replacing the Kraus operators KJt by the photocounting
 Kraus operators.
@@ -1885,15 +1885,15 @@ obtained using exact diagonalization.
 3. Results for homodyne detection
 As explained in the main text, the FI eventually
 reaches a long-time regime in which it becomes propor-
-tional to t, i.e. I (h) φ (φ0, t) ∝ t [49, 59, 62, 76]. The time
+tional to t, i.e. I(h) φ (φ0, t) ∝ t [49, 59, 62, 76]. The time
 required to enter this regime shows some dependence on
-ω/ωc, but only a weak dependence on N . In practice,
+ω/ωc, but only a weak dependence on N. In practice,
 for times of order κT ∼ 10, the FI has already converged
 to this stationary behavior. We therefore focus on this
-long-time regime and examine whether the rate I (h) φ dis-
+long-time regime and examine whether the rate I(h) φ dis-
 plays the same scaling as the QFI.
 In Figure 13 we show the results for β − φ = 0 [panels
-(a),(b)] and β −φ = π/4 [panels (c),(d)]. We also checked
+(a),(b)] and β−φ = π/4 [panels (c),(d)]. We also checked
 β−φ = π/3, obtaining qualitatively similar behavior. We
 consider system sizes from N = 10 to N = 40. In general,
 larger N and larger ω/ωc require smaller δt to ensure
@@ -1928,7 +1928,7 @@ same size range.
 As for the homodyne FI, the FI for photocounting in
 the perfect absorber protocol eventually reaches a long-
 time regime in which it becomes proportional to t, i.e.
-I (c) φ ∝ t [49, 59, 62, 76]. In other words, the long-time
+I(c) φ ∝ t [49, 59, 62, 76]. In other words, the long-time
 FI rate becomes constant, which we show in Figures 15
 and 16 both in the stationary regime for ω/ωc = 0.25 in
 panel (a) and ω/ωc = 0.75 in panel (b), and in the time
