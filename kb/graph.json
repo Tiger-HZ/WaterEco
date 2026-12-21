@@ -25,22 +25,22 @@
    "cnt": 72
   },
   {
+   "id": "waterbody_820ca5250d",
+   "name": "太湖",
+   "type": "waterbody",
+   "cnt": 71
+  },
+  {
    "id": "pollutant_d1b3b5aa12",
    "name": "氨氮",
    "type": "pollutant",
    "cnt": 71
   },
   {
-   "id": "waterbody_820ca5250d",
-   "name": "太湖",
-   "type": "waterbody",
-   "cnt": 70
-  },
-  {
    "id": "waterbody_650d27ae83",
    "name": "太湖流域",
    "type": "waterbody",
-   "cnt": 57
+   "cnt": 58
   },
   {
    "id": "waterbody_61a0394236",
@@ -64,7 +64,7 @@
    "id": "facility_69714bebfb",
    "name": "入河排污口",
    "type": "facility",
-   "cnt": 48
+   "cnt": 49
   },
   {
    "id": "facility_3b78f02305",
@@ -163,16 +163,16 @@
    "cnt": 27
   },
   {
+   "id": "pollutant_81ba2696eb",
+   "name": "新污染物",
+   "type": "pollutant",
+   "cnt": 24
+  },
+  {
    "id": "waterbody_a1eda19ba4",
    "name": "钱塘江",
    "type": "waterbody",
    "cnt": 24
-  },
-  {
-   "id": "pollutant_81ba2696eb",
-   "name": "新污染物",
-   "type": "pollutant",
-   "cnt": 23
   },
   {
    "id": "pollutant_e704f0b3a6",
@@ -277,15 +277,15 @@
    "cnt": 12
   },
   {
-   "id": "indicator_1768793df2",
-   "name": "生物完整性指数",
-   "type": "indicator",
-   "cnt": 11
-  },
-  {
    "id": "action_a0689cf40b",
    "name": "河湖长制",
    "type": "action",
+   "cnt": 12
+  },
+  {
+   "id": "indicator_1768793df2",
+   "name": "生物完整性指数",
+   "type": "indicator",
    "cnt": 11
   },
   {
@@ -612,7 +612,7 @@
    "s": "waterbody_650d27ae83",
    "t": "waterbody_820ca5250d",
    "rel": "co_occurs",
-   "w": 57
+   "w": 58
   },
   {
    "s": "facility_0f56c4f56d",
@@ -624,7 +624,7 @@
    "s": "facility_69714bebfb",
    "t": "waterbody_650d27ae83",
    "rel": "co_occurs",
-   "w": 7
+   "w": 8
   },
   {
    "s": "facility_13db6394e7",
@@ -678,7 +678,7 @@
    "s": "facility_69714bebfb",
    "t": "waterbody_820ca5250d",
    "rel": "co_occurs",
-   "w": 11
+   "w": 12
   },
   {
    "s": "facility_13db6394e7",
@@ -786,7 +786,7 @@
    "s": "facility_69714bebfb",
    "t": "pollutant_81ba2696eb",
    "rel": "co_occurs",
-   "w": 6
+   "w": 7
   },
   {
    "s": "action_a77a5a6cc6",
@@ -2400,7 +2400,7 @@
    "s": "action_a0689cf40b",
    "t": "pollutant_81ba2696eb",
    "rel": "co_occurs",
-   "w": 2
+   "w": 3
   },
   {
    "s": "action_d57d01466b",
@@ -3042,7 +3042,7 @@
    "s": "action_a0689cf40b",
    "t": "facility_69714bebfb",
    "rel": "co_occurs",
-   "w": 3
+   "w": 4
   },
   {
    "s": "action_a0689cf40b",
@@ -3102,7 +3102,7 @@
    "s": "action_a0689cf40b",
    "t": "waterbody_820ca5250d",
    "rel": "co_occurs",
-   "w": 3
+   "w": 4
   },
   {
    "s": "indicator_1768793df2",
@@ -4401,6 +4401,12 @@
    "w": 2
   },
   {
+   "s": "action_a0689cf40b",
+   "t": "waterbody_650d27ae83",
+   "rel": "co_occurs",
+   "w": 2
+  },
+  {
    "s": "facility_0f56c4f56d",
    "t": "tech_5d7b54c806",
    "rel": "co_occurs",
@@ -5481,6 +5487,18 @@
    "w": 2
   },
   {
+   "s": "pollutant_81ba2696eb",
+   "t": "waterbody_650d27ae83",
+   "rel": "co_occurs",
+   "w": 2
+  },
+  {
+   "s": "pollutant_81ba2696eb",
+   "t": "waterbody_820ca5250d",
+   "rel": "co_occurs",
+   "w": 2
+  },
+  {
    "s": "pollutant_13bd1c628e",
    "t": "pollutant_7dcf619f1b",
    "rel": "co_occurs",
@@ -5489,7 +5507,7 @@
  ],
  "stats": {
   "nodes": 100,
-  "edges": 814,
+  "edges": 817,
   "by_type": {
    "waterbody": 14,
    "facility": 10,
@@ -5502,9 +5520,9 @@
    "regulation": 6
   },
   "by_rel": {
-   "co_occurs": 814
+   "co_occurs": 817
   },
-  "regulation_total": 751,
+  "regulation_total": 752,
   "note": "v2 专业化：法规不再作为节点，改为同文件内专业实体共现网络；旗舰法规保留为骨架锚点"
  },
  "schema_version": "2026.10"
