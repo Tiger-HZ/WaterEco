@@ -34,7 +34,7 @@
    "id": "pollutant_d1b3b5aa12",
    "name": "氨氮",
    "type": "pollutant",
-   "cnt": 71
+   "cnt": 72
   },
   {
    "id": "waterbody_650d27ae83",
@@ -64,7 +64,7 @@
    "id": "facility_69714bebfb",
    "name": "入河排污口",
    "type": "facility",
-   "cnt": 49
+   "cnt": 50
   },
   {
    "id": "facility_3b78f02305",
@@ -247,15 +247,21 @@
    "cnt": 16
   },
   {
+   "id": "pollutant_7dcf619f1b",
+   "name": "溶解氧",
+   "type": "pollutant",
+   "cnt": 15
+  },
+  {
    "id": "waterbody_5c3827315c",
    "name": "西湖",
    "type": "waterbody",
    "cnt": 15
   },
   {
-   "id": "pollutant_7dcf619f1b",
-   "name": "溶解氧",
-   "type": "pollutant",
+   "id": "issue_215a4a107d",
+   "name": "畜禽养殖污染",
+   "type": "issue",
    "cnt": 14
   },
   {
@@ -265,21 +271,15 @@
    "cnt": 14
   },
   {
-   "id": "issue_215a4a107d",
-   "name": "畜禽养殖污染",
-   "type": "issue",
+   "id": "action_a0689cf40b",
+   "name": "河湖长制",
+   "type": "action",
    "cnt": 13
   },
   {
    "id": "tech_5d7b54c806",
    "name": "生态缓冲带",
    "type": "tech",
-   "cnt": 12
-  },
-  {
-   "id": "action_a0689cf40b",
-   "name": "河湖长制",
-   "type": "action",
    "cnt": 12
   },
   {
@@ -391,6 +391,12 @@
    "cnt": 8
   },
   {
+   "id": "issue_ef35e3c723",
+   "name": "返黑返臭",
+   "type": "issue",
+   "cnt": 8
+  },
+  {
    "id": "action_90dc7579a9",
    "name": "美丽河湖建设",
    "type": "action",
@@ -412,12 +418,6 @@
    "id": "indicator_f5ec36028d",
    "name": "再生水利用率",
    "type": "indicator",
-   "cnt": 7
-  },
-  {
-   "id": "issue_ef35e3c723",
-   "name": "返黑返臭",
-   "type": "issue",
    "cnt": 7
   },
   {
@@ -1014,13 +1014,13 @@
    "s": "facility_69714bebfb",
    "t": "issue_215a4a107d",
    "rel": "co_occurs",
-   "w": 3
+   "w": 4
   },
   {
    "s": "facility_69714bebfb",
    "t": "issue_ef35e3c723",
    "rel": "co_occurs",
-   "w": 6
+   "w": 7
   },
   {
    "s": "facility_69714bebfb",
@@ -1074,7 +1074,7 @@
    "s": "issue_215a4a107d",
    "t": "issue_ef35e3c723",
    "rel": "co_occurs",
-   "w": 2
+   "w": 3
   },
   {
    "s": "issue_215a4a107d",
@@ -2604,7 +2604,7 @@
    "s": "issue_215a4a107d",
    "t": "pollutant_d1b3b5aa12",
    "rel": "co_occurs",
-   "w": 4
+   "w": 5
   },
   {
    "s": "issue_c533f43081",
@@ -2910,7 +2910,7 @@
    "s": "facility_69714bebfb",
    "t": "pollutant_d1b3b5aa12",
    "rel": "co_occurs",
-   "w": 2
+   "w": 3
   },
   {
    "s": "action_e15b6ba3d1",
@@ -3042,7 +3042,7 @@
    "s": "action_a0689cf40b",
    "t": "facility_69714bebfb",
    "rel": "co_occurs",
-   "w": 4
+   "w": 5
   },
   {
    "s": "action_a0689cf40b",
@@ -3414,7 +3414,7 @@
    "s": "action_a0689cf40b",
    "t": "issue_ef35e3c723",
    "rel": "co_occurs",
-   "w": 2
+   "w": 3
   },
   {
    "s": "action_a0689cf40b",
@@ -4176,7 +4176,7 @@
    "s": "pollutant_7dcf619f1b",
    "t": "pollutant_d1b3b5aa12",
    "rel": "co_occurs",
-   "w": 5
+   "w": 6
   },
   {
    "s": "pollutant_2a0d8fe88b",
@@ -4537,6 +4537,18 @@
    "t": "waterbody_b12dec9cee",
    "rel": "co_occurs",
    "w": 3
+  },
+  {
+   "s": "issue_ef35e3c723",
+   "t": "pollutant_7dcf619f1b",
+   "rel": "co_occurs",
+   "w": 2
+  },
+  {
+   "s": "issue_ef35e3c723",
+   "t": "pollutant_d1b3b5aa12",
+   "rel": "co_occurs",
+   "w": 2
   },
   {
    "s": "issue_4f800ff359",
@@ -5513,7 +5525,7 @@
  ],
  "stats": {
   "nodes": 100,
-  "edges": 818,
+  "edges": 820,
   "by_type": {
    "waterbody": 14,
    "facility": 10,
@@ -5526,9 +5538,9 @@
    "regulation": 6
   },
   "by_rel": {
-   "co_occurs": 818
+   "co_occurs": 820
   },
-  "regulation_total": 758,
+  "regulation_total": 760,
   "note": "v2 专业化：法规不再作为节点，改为同文件内专业实体共现网络；旗舰法规保留为骨架锚点"
  },
  "schema_version": "2026.10"
